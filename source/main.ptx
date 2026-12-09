@@ -41,8 +41,6 @@
     
     <chapter xml:id="handouts">
       <title>Daily Prep</title>
-      <!-- Include handouts -->
-      <!--<xi:include href="./handouts/handout-filename.ptx"/>-->
       <xi:include href="./handouts/11PrepAverageVelocity.ptx"/>
       <xi:include href="./handouts/12PrepNotionOfLimit.ptx"/> 
       <xi:include href="./handouts/13PrepDerivativeAtAPoint.ptx"/> 
@@ -70,7 +68,7 @@
       <xi:include href="./handouts/51PrepConstructingAntiderivatives.ptx"/>
       <xi:include href="./handouts/52PrepSecondFundamentalThmOfCalculus.ptx"/>
       <xi:include href="./handouts/53PrepIntegrationBySubstitution.ptx"/> 
-    </chapter>
+    </chapter> 
 
     <chapter xml:id="activities">
       <title>In-Class Activities</title>
@@ -81,12 +79,7 @@
         </p>
       </introduction>
 
-      <!-- Remove the example and replace with your own activities -->
-      <!-- <xi:include href="./activities/01-intro-activity.ptx"/> -->
-
-      
-  <!-- <section xml:id="ACchapter1activities"> 
-    <paragraphs>Chapter 1 Activities</paragraphs> -->
+    <paragraphs>Chapter 1 Activities</paragraphs> 
 
       <xi:include href="./class-activities/act-1-1-1.xml"/>
       <xi:include href="./class-activities/act-1-1-2.xml"/>
@@ -110,9 +103,7 @@
       <xi:include href="./class-activities/act-1-8-1.xml"/>
       <xi:include href="./class-activities/act-1-8-2.xml"/> 
 
-  <!-- </section>
-  <section xml:id="ACchapter2activities"> 
-    <paragraphs>Chapter 2 Activities</paragraphs> -->
+
       <xi:include href="./class-activities/act-2-1-1.xml"/>
       <xi:include href="./class-activities/act-2-1-2.xml"/>
       <xi:include href="./class-activities/act-2-1-3.xml"/>
@@ -127,10 +118,7 @@
       <xi:include href="./class-activities/act-2-6-4.xml"/>
       <xi:include href="./class-activities/act-2-7-1.xml"/>
       <xi:include href="./class-activities/act-2-7-3.xml"/> 
-  <!-- </section>
 
-    <section xml:id="ACchapter3activities"> 
-    <p>Chapter 3 Activities</p> -->
       <xi:include href="./class-activities/act-3-1-0.xml"/>
       <xi:include href="./class-activities/act-3-1-1.xml"/>
       <xi:include href="./class-activities/act-3-1-3.xml"/>
@@ -144,10 +132,8 @@
       <xi:include href="./class-activities/act-3-6-0.xml"/>
       <xi:include href="./class-activities/act-3-6-1.xml"/>
       <xi:include href="./class-activities/act-3-6-2.xml"/> 
-  <!-- </section> 
 
-    <section xml:id="ACchapter3activities"> 
-    <p>Chapter 4 Activities</p> -->
+
       <xi:include href="./class-activities/act-4-1-1.xml"/>
       <xi:include href="./class-activities/act-4-1-2.xml"/>
       <xi:include href="./class-activities/act-4-1-3.xml"/>
@@ -165,14 +151,13 @@
       <xi:include href="./class-activities/act-5-3-1.xml"/>
       <xi:include href="./class-activities/act-5-3-2.xml"/>
       <xi:include href="./class-activities/act-5-3-3.xml"/> 
-      <!-- </section> -->
 
-      <!-- Add more xi:include files here to include them in the main course -->
-    </chapter>
+    </chapter> 
 
  <chapter xml:id="past_exams">
       <title>Past Exams</title>
-    <xi:include href="./handouts/Sp26Exam1.ptx"/>
+    <xi:include href="./handouts/F26Exam1.ptx"/>
+    <xi:include href="./handouts/Sp26Exam1.ptx"/> 
     <xi:include href="./handouts/F25Exam1.ptx"/>
     <xi:include href="./handouts/F24Exam1.ptx"/>
     <xi:include href="./handouts/Sp26Exam2.ptx"/>
