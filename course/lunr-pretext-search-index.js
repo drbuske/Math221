@@ -2787,13 +2787,148 @@ var ptx_lunr_docs = [
   "url": "past_exams-2.html",
   "type": "Handout",
   "number": "",
+  "title": "Exam 1 - Fall 2026",
+  "body": " Exam 1 - Fall 2026   Topics  1.1-1.7  Be sure to try each question before looking at the solutions.   Questions      Rank from smallest to largest.    For which values ( and\/or ) is ?     The graph of .   A graph of a function on a coordinate plane.               are both negative since the graph is concave down there.        The graph of a function is continuous at . Which statements must be true?       exists.    No. Continuity does not guarantee differentiability.           Correct. This is exactly the definition of continuity at .       exists.    No. Continuity alone does not imply that a second derivative exists.           No. A continuous function can take any value at .       exists.    Correct. Since , this expression becomes , which must exist because is continuous at .        Suppose and . Which sentence best describes the graph near ?      Increasing and concave up.    No. Since , the function is increasing, but means the graph is concave down.      Decreasing and concave up.    No. Since , the function is increasing, not decreasing.      Increasing and concave down.    Correct. Since , the function is increasing near . Since , the graph is concave down near .      Decreasing and concave down.    No. The graph is concave down, but indicates that the function is increasing rather than decreasing.        A car's position is given by where is miles north of the starting location and is time in hours. You are told that Describe a driving scenario that could produce these conditions.    The velocity of the car is -20 miles per hour at time hours. That is, it is moving south at that time. Also, the velocity is becoming less negative at that time (it is moving south more slowly).      A population is measured in thousands of organisms and is measured in hours. Suppose Interpret this statement in one complete sentence, including units.    After 8 hours, the population is decreasing at a rate of 0.4 thousand organisms (or 400 organisms) per hour.      A function has the following properties: Sketch a possible graph and clearly indicate points on the graph at and at . Here is the average rate of change on the interval.      A possible graph of .   Graph of a smooth curve with two local maxima and one local minimum. The curve crosses the x-axis three times and has closed endpoints below the x-axis on the left and right.          The position , in meters ( ) of a runner at time in seconds ( ) is recorded every second.      Use a central difference approximation to estimate .    Use a central difference approximation to estimate .    Based on your answers above, do you think is positive, negative, or zero? Explain.                    since is increasing.         The graph of a function is shown in .   A graph of .   Graph of a piecewise function with a local maximum at (-4, 7), a corner at (-2, 3), a jump discontinuity at x=1, a vertical asymptote at x=3, and a removable discontinuity at x=4 with f(4)=4.       Find (or approximate) the following derivatives (if the derivative does not exist, write DNE).                  Fill in the following table. If the answer does not exist, write DNE.                                                                                          3  4  3.5  DNE  4     3  4  4.5   1     3  4  3.5   1     3  4  DNE   1           A particle is moving alone a horizontal line. After seconds, the distance the particle has traveled is given by meters.   Calculate the average velocity of the particle between and seconds. Be sure to include units!    Set up a limit that expresses (explicitly) the instantaneous velocity of this particle at time seconds. You do not need to fully evaluate this limit.          meters per second             Three functions are graphed in . One is , one is , and one is . Which is which? Label each accordingly.   , and . Which is which?   Graph of three smooth curves: a solid green curve with a local minimum and maximum, a dashed blue increasing curve, and a dotted purple upward-opening parabola. The curves intersect at several points.       is the purple dash-dot curve that looks like a parabola (it isn't a parabola); is the dashed blue curve that is always increasing; is the green curve that looks like a sine wave (it isn't!).      Compute the value of each limit below (or state DNE if it does not exist).                                The derivative of a function is positive, decreasing, and concave up. The function is      decreasing and concave up    No. Since is positive, is increasing. Since is decreasing, is concave down.      increasing and concave up    No. Since is decreasing, is concave down.      decreasing and concave down    No. Since is positive, is increasing.      increasing and concave down    Correct. Since is positive, is increasing. Since is decreasing, is concave down.        The derivative of a function is positive, decreasing, and concave up. We cannot tell if is positive or negative. Why?    The graph of can be shifted up or down by any amount and it does not change the slope, , of the function.      Let . Use the definition of a derivative to calculate a formula for for any .           "
+},
+{
+  "id": "exam1-f26-q1",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q1",
+  "type": "Exercise",
+  "number": "1",
+  "title": "",
+  "body": "    Rank from smallest to largest.    For which values ( and\/or ) is ?     The graph of .   A graph of a function on a coordinate plane.               are both negative since the graph is concave down there.     "
+},
+{
+  "id": "exam1-f26-q2",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q2",
+  "type": "Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The graph of a function is continuous at . Which statements must be true?       exists.    No. Continuity does not guarantee differentiability.           Correct. This is exactly the definition of continuity at .       exists.    No. Continuity alone does not imply that a second derivative exists.           No. A continuous function can take any value at .       exists.    Correct. Since , this expression becomes , which must exist because is continuous at .     "
+},
+{
+  "id": "exam1-f26-q3",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q3",
+  "type": "Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose and . Which sentence best describes the graph near ?      Increasing and concave up.    No. Since , the function is increasing, but means the graph is concave down.      Decreasing and concave up.    No. Since , the function is increasing, not decreasing.      Increasing and concave down.    Correct. Since , the function is increasing near . Since , the graph is concave down near .      Decreasing and concave down.    No. The graph is concave down, but indicates that the function is increasing rather than decreasing.     "
+},
+{
+  "id": "exam1-f26-q4",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q4",
+  "type": "Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A car's position is given by where is miles north of the starting location and is time in hours. You are told that Describe a driving scenario that could produce these conditions.    The velocity of the car is -20 miles per hour at time hours. That is, it is moving south at that time. Also, the velocity is becoming less negative at that time (it is moving south more slowly).   "
+},
+{
+  "id": "exam1-f26-q5",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q5",
+  "type": "Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  A population is measured in thousands of organisms and is measured in hours. Suppose Interpret this statement in one complete sentence, including units.    After 8 hours, the population is decreasing at a rate of 0.4 thousand organisms (or 400 organisms) per hour.   "
+},
+{
+  "id": "exam1-f26-q6",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q6",
+  "type": "Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  A function has the following properties: Sketch a possible graph and clearly indicate points on the graph at and at . Here is the average rate of change on the interval.      A possible graph of .   Graph of a smooth curve with two local maxima and one local minimum. The curve crosses the x-axis three times and has closed endpoints below the x-axis on the left and right.       "
+},
+{
+  "id": "exam1-f26-q7",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q7",
+  "type": "Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  The position , in meters ( ) of a runner at time in seconds ( ) is recorded every second.      Use a central difference approximation to estimate .    Use a central difference approximation to estimate .    Based on your answers above, do you think is positive, negative, or zero? Explain.                    since is increasing.      "
+},
+{
+  "id": "exam1-f26-q8",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q8",
+  "type": "Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  The graph of a function is shown in .   A graph of .   Graph of a piecewise function with a local maximum at (-4, 7), a corner at (-2, 3), a jump discontinuity at x=1, a vertical asymptote at x=3, and a removable discontinuity at x=4 with f(4)=4.       Find (or approximate) the following derivatives (if the derivative does not exist, write DNE).                  Fill in the following table. If the answer does not exist, write DNE.                                                                                          3  4  3.5  DNE  4     3  4  4.5   1     3  4  3.5   1     3  4  DNE   1        "
+},
+{
+  "id": "exam1-f26-q9",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q9",
+  "type": "Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  A particle is moving alone a horizontal line. After seconds, the distance the particle has traveled is given by meters.   Calculate the average velocity of the particle between and seconds. Be sure to include units!    Set up a limit that expresses (explicitly) the instantaneous velocity of this particle at time seconds. You do not need to fully evaluate this limit.          meters per second          "
+},
+{
+  "id": "exam1-f26-q10",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q10",
+  "type": "Exercise",
+  "number": "10",
+  "title": "",
+  "body": "  Three functions are graphed in . One is , one is , and one is . Which is which? Label each accordingly.   , and . Which is which?   Graph of three smooth curves: a solid green curve with a local minimum and maximum, a dashed blue increasing curve, and a dotted purple upward-opening parabola. The curves intersect at several points.       is the purple dash-dot curve that looks like a parabola (it isn't a parabola); is the dashed blue curve that is always increasing; is the green curve that looks like a sine wave (it isn't!).   "
+},
+{
+  "id": "exam1-f26-q11",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q11",
+  "type": "Exercise",
+  "number": "11",
+  "title": "",
+  "body": "  Compute the value of each limit below (or state DNE if it does not exist).                             "
+},
+{
+  "id": "exam1-f26-q12",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q12",
+  "type": "Exercise",
+  "number": "12",
+  "title": "",
+  "body": "  The derivative of a function is positive, decreasing, and concave up. The function is      decreasing and concave up    No. Since is positive, is increasing. Since is decreasing, is concave down.      increasing and concave up    No. Since is decreasing, is concave down.      decreasing and concave down    No. Since is positive, is increasing.      increasing and concave down    Correct. Since is positive, is increasing. Since is decreasing, is concave down.     "
+},
+{
+  "id": "exam1-f26-q13",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q13",
+  "type": "Exercise",
+  "number": "13",
+  "title": "",
+  "body": "  The derivative of a function is positive, decreasing, and concave up. We cannot tell if is positive or negative. Why?    The graph of can be shifted up or down by any amount and it does not change the slope, , of the function.   "
+},
+{
+  "id": "exam1-f26-q14",
+  "level": "2",
+  "url": "past_exams-2.html#exam1-f26-q14",
+  "type": "Exercise",
+  "number": "14",
+  "title": "",
+  "body": "  Let . Use the definition of a derivative to calculate a formula for for any .        "
+},
+{
+  "id": "past_exams-3",
+  "level": "1",
+  "url": "past_exams-3.html",
+  "type": "Handout",
+  "number": "",
   "title": "Exam 1 - Spring 2026",
   "body": " Exam 1 - Spring 2026   Topics  1.1-1.7  Be sure to try each question before looking at the solutions.   Questions   The graph of a function is shown in . Carefully sketch the graph of . Be sure to clearly identify any locations at which does not exist.  The graph of is given. Sketch the graph of .   A graph of a function on a coordinate plane. The graph is constant at negative three for all x-values less than or equal to negative two. At x equals negative two, the graph changes to a straight line that rises to an open circle at the origin. To the right of the origin, the graph follows a smooth increasing curve that starts at the open circle, passes through approximately the point two comma one, and becomes steeper as x increases. The x-axis and y-axis are labeled, and gridlines mark integer values.         The graph of and its derivative .   The blue graph is a piecewise function. For x less than or equal to negative two, the graph is a horizontal line at y equals negative three extending to the left. From x equals negative two to x equals zero, the graph is a straight line segment rising from the point negative two, negative three to an open circle at the origin. For x greater than zero, the graph follows an upward-opening parabola that begins at the open circle at the origin and rises increasingly steeply as x increases. The red graph is a piecewise function shown with dashed lines. For x less than negative two, the graph is a horizontal line on the x-axis, ending with an open circle at the point negative two, zero. For x between negative two and zero, the graph is a horizontal line at y equals one and one-half, with open circles at both endpoints. For x greater than zero, the graph is a dashed line beginning at an open circle at the origin and rising with constant positive slope, passing through points such as two, one and four, two.         On draw the graph of a function for which   ,   ,   , and  the average rate of change of on the interval is negative.  Clearly label values of points on the graph at and .  Graph a function meeting the required conditions.   An empty coordinate axes system.         The graph of one function meeting the required conditions.   A dashed red curve on a coordinate plane passes through the labeled points negative three, three and two, zero. The curve decreases from left to right and is concave downward, flattening near the point negative three, three and becoming steeper as x increases. The graph continues beyond the visible window in both directions, indicated by arrowheads at the ends. The x-axis and y-axis are labeled, and gridlines with integer markings are shown.          Show, by giving a specific example, that it is possible that even though for all real numbers . Justify your answer.    Answers vary. For example,       The value (in dollars) of a painting years after it is purchased is modeled by     Find the average rate of change in the value of the painting between the first ( ) and fifth ( ) years. Give proper units.    In one sentence, explain the meaning of the value in this context. Be sure to include proper units in your response.         and , so the average rate of change is dollars per year.     represents the instantaneous rate at which the value of the painting is changing, measured in dollars per year, four years after purchase.        Calculate each one-sided limit below or state that it does not exist. Justify your answer.                                          During a chemical reaction, the temperature is modeled by , measured in degrees Celsius, where time is measured in minutes. At minutes, the derivative is . Which statement correctly interprets this?      At 4 minutes, the temperature is increasing at a rate of per minute.    Correct.      The temperature increases by every 0.8 minutes.    No. This is a rate, but not an instantaneous rate.      The temperature is at 4 minutes.    No. A derivative involves the rate of change.      Between 3 and 4 minutes, the temperature increased by exactly .    No. The rate of change should be instant and not over a time interval of 1 minute.      The temperature has increased by a total of since the reaction began.    No. This is not an instantaneous rate.        The height of a rocket above the ground is , measured in meters, at time seconds after launch. It is observed that . Which statement correctly interprets this?      At 12 seconds, the rocket's velocity is decreasing at a rate of 4.2 m\/s per second.    Correct.      At 12 seconds, the rocket is falling back to the ground at a rate of 4.2 m\/s.    No. That is .      The rocket's speed is constant.    No. The second derivative is acceleration and not velocity or speed.      The rocket falls 4.2 meters between 12 and 13 seconds.    No. This is not an average velocity; it is an acceleration.      At 12 seconds, the rocket's height is concave up.    No. The graph of the rocket's height would be concave down at time .        The graph of a function defined on domain is shown in .   Graph of .   A graph showing a function having domain of -5 to infinity.      List all values of for which is not differentiable.    List all values of for which is not continuous.    List all values of for which     Calculate .    Compare and contrast and .                  since is continuous at . Meanwhile, since that is the slope (or derivative) at .         The limit represents the derivative , where:      ,    Correct.      ,      ,      None of these.      ,       The graph of a function is shown in . Is positive, negative, or zero?  The graph of function .   A graph of a smooth curve on a coordinate plane. The curve decreases to a local minimum at approximately the point zero, one, then rises to a local maximum near the point two, four, and then decreases steeply, crossing the x-axis near x equals three. A filled point labeled (a,f(a)) lies on the increasing part of the curve between the local minimum and local maximum, at approximately (1.5,3.6). The x-axis and y-axis are labeled, and gridlines with integer markings are shown.         Positive    Correct.      Negative      Zero        The graph of a function is shown in . Is positive, negative, or zero?      Positive    Correct.      Negative      Zero        A meteorologist monitors the air pressure (in millibars) at a weather station over a short period of time. Measurements are taken every 2 hours.   Pressure data.    Time (hours)  0  2  4  6  8  10    Pressure (mb)  1018.2  1017.5  1015.9  1014.8  1014.6  1015.0       Use a central difference to estimate . Include units.    Estimate using the symmetric second-difference formula  Include units and interpret whether the pressure change is accelerating or decelerating at hours.        We compute:     We compute:   Since , the pressure is decreasing at a decreasing rate (the pressure trend is decelerating).        Let the height of an object (in feet) above the ground at time (measured in seconds) be given by     Expand and simplify .    Using your response to part (a), evaluate .    Interpret the meaning of the value found in part (b) in a physical context.    Geometrically interpret the meaning of the value found in part (b).        We compute:          At time second, the object's instantaneous velocity is feet per second. If up is the positive direction, then the object is moving downward at time .    The value is the slope of the tangent line to the graph of at .        "
 },
 {
   "id": "exam1-s26-q1",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q1",
+  "url": "past_exams-3.html#exam1-s26-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -2802,7 +2937,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q2",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q2",
+  "url": "past_exams-3.html#exam1-s26-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -2811,7 +2946,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q3",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q3",
+  "url": "past_exams-3.html#exam1-s26-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -2820,7 +2955,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q4",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q4",
+  "url": "past_exams-3.html#exam1-s26-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -2829,7 +2964,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q5",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q5",
+  "url": "past_exams-3.html#exam1-s26-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -2838,7 +2973,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q6",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q6",
+  "url": "past_exams-3.html#exam1-s26-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -2847,7 +2982,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q7",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q7",
+  "url": "past_exams-3.html#exam1-s26-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -2856,7 +2991,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q8",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q8",
+  "url": "past_exams-3.html#exam1-s26-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -2865,7 +3000,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q9",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q9",
+  "url": "past_exams-3.html#exam1-s26-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -2874,7 +3009,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q10",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q10",
+  "url": "past_exams-3.html#exam1-s26-q10",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -2883,7 +3018,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q10b",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q10b",
+  "url": "past_exams-3.html#exam1-s26-q10b",
   "type": "Exercise",
   "number": "11",
   "title": "",
@@ -2892,7 +3027,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q11",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q11",
+  "url": "past_exams-3.html#exam1-s26-q11",
   "type": "Exercise",
   "number": "12",
   "title": "",
@@ -2901,16 +3036,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-s26-q12",
   "level": "2",
-  "url": "past_exams-2.html#exam1-s26-q12",
+  "url": "past_exams-3.html#exam1-s26-q12",
   "type": "Exercise",
   "number": "13",
   "title": "",
   "body": "  Let the height of an object (in feet) above the ground at time (measured in seconds) be given by     Expand and simplify .    Using your response to part (a), evaluate .    Interpret the meaning of the value found in part (b) in a physical context.    Geometrically interpret the meaning of the value found in part (b).        We compute:          At time second, the object's instantaneous velocity is feet per second. If up is the positive direction, then the object is moving downward at time .    The value is the slope of the tangent line to the graph of at .     "
 },
 {
-  "id": "past_exams-3",
+  "id": "past_exams-4",
   "level": "1",
-  "url": "past_exams-3.html",
+  "url": "past_exams-4.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 1 - Fall 2025",
@@ -2919,7 +3054,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q1",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q1",
+  "url": "past_exams-4.html#exam1-f25-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -2928,7 +3063,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q2",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q2",
+  "url": "past_exams-4.html#exam1-f25-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -2937,7 +3072,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q3",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q3",
+  "url": "past_exams-4.html#exam1-f25-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -2946,7 +3081,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q4",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q4",
+  "url": "past_exams-4.html#exam1-f25-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -2955,7 +3090,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q5",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q5",
+  "url": "past_exams-4.html#exam1-f25-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -2964,7 +3099,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q6",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q6",
+  "url": "past_exams-4.html#exam1-f25-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -2973,7 +3108,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q7",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q7",
+  "url": "past_exams-4.html#exam1-f25-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -2982,7 +3117,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q8",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q8",
+  "url": "past_exams-4.html#exam1-f25-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -2991,7 +3126,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q9",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q9",
+  "url": "past_exams-4.html#exam1-f25-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -3000,7 +3135,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q11",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q11",
+  "url": "past_exams-4.html#exam1-f25-q11",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -3009,16 +3144,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f25-q13",
   "level": "2",
-  "url": "past_exams-3.html#exam1-f25-q13",
+  "url": "past_exams-4.html#exam1-f25-q13",
   "type": "Exercise",
   "number": "11",
   "title": "",
   "body": "  A scientist measures the temperature (measured in kelvins) of a certain metal bar seconds after heat is removed. The equation models the data observed.  The scientist also observes that the length of the metal bar (measured in centimeters) depends on its temperature through the equation     Explain the meaning of in the context of this problem. Be sure to include units.    Describe as precisely and specifically as you can what the quantity represents in the context of this problem.    Do you expect to be positive or negative? Why? What are the units for this value and what does the value of physically represent?         gives the rate at which the temperature of the bar increases (in Kelvin per second) 300 seconds after the heat is removed.    This is the average rate of change of the temperature of the bar between times 152 and 273 seconds (measured in Kelvin per second).    I expect to be positive since the length of bar should increase as it gets warmer. Units are centimeters per Kelvin. represents the rate at which length of bar increases due to change in temperature at the instant the temperature of the bar is 400 Kelvin.     "
 },
 {
-  "id": "past_exams-4",
+  "id": "past_exams-5",
   "level": "1",
-  "url": "past_exams-4.html",
+  "url": "past_exams-5.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 1 - Fall 2024",
@@ -3027,7 +3162,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q1",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q1",
+  "url": "past_exams-5.html#exam1-f24-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3036,7 +3171,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q2",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q2",
+  "url": "past_exams-5.html#exam1-f24-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3045,7 +3180,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q3",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q3",
+  "url": "past_exams-5.html#exam1-f24-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3054,7 +3189,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q4",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q4",
+  "url": "past_exams-5.html#exam1-f24-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3063,7 +3198,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q5",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q5",
+  "url": "past_exams-5.html#exam1-f24-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3072,7 +3207,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q6",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q6",
+  "url": "past_exams-5.html#exam1-f24-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3081,7 +3216,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q7",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q7",
+  "url": "past_exams-5.html#exam1-f24-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3090,7 +3225,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q8",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q8",
+  "url": "past_exams-5.html#exam1-f24-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3099,7 +3234,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q9",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q9",
+  "url": "past_exams-5.html#exam1-f24-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -3108,7 +3243,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q10",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q10",
+  "url": "past_exams-5.html#exam1-f24-q10",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -3117,7 +3252,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q11",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q11",
+  "url": "past_exams-5.html#exam1-f24-q11",
   "type": "Exercise",
   "number": "11",
   "title": "",
@@ -3126,7 +3261,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam1-f24-q12",
   "level": "2",
-  "url": "past_exams-4.html#exam1-f24-q12",
+  "url": "past_exams-5.html#exam1-f24-q12",
   "type": "Exercise",
   "number": "12",
   "title": "",
@@ -3135,7 +3270,7 @@ var ptx_lunr_docs = [
 {
   "id": "exercises-f24exam1-14",
   "level": "2",
-  "url": "past_exams-4.html#exercises-f24exam1-14",
+  "url": "past_exams-5.html#exercises-f24exam1-14",
   "type": "Exercise",
   "number": "13",
   "title": "",
@@ -3144,7 +3279,7 @@ var ptx_lunr_docs = [
 {
   "id": "exercises-f24exam1-15",
   "level": "2",
-  "url": "past_exams-4.html#exercises-f24exam1-15",
+  "url": "past_exams-5.html#exercises-f24exam1-15",
   "type": "Exercise",
   "number": "14",
   "title": "",
@@ -3153,16 +3288,16 @@ var ptx_lunr_docs = [
 {
   "id": "exercises-f24exam1-16",
   "level": "2",
-  "url": "past_exams-4.html#exercises-f24exam1-16",
+  "url": "past_exams-5.html#exercises-f24exam1-16",
   "type": "Exercise",
   "number": "15",
   "title": "",
   "body": "   Copilot was given the following prompt.   A graph produced by Copilot .   Screenshot of a chat message containing the prompt: “Produce a graph of a function that is continuous at x = 1 and x = 3 but not differentiable at those values.”     Copilot returned the graph in and gave the piecewise-defined function     Using a limit, explain how you can be certain that is indeed continuous at .    We now wish to decide if Copilot is correct about not being differentiable at . To investigate, compute the value of   Show all steps in your calculation.    It can be shown that   Using your answer to part (b), determine if is differentiable at .     "
 },
 {
-  "id": "past_exams-5",
+  "id": "past_exams-6",
   "level": "1",
-  "url": "past_exams-5.html",
+  "url": "past_exams-6.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 2 - Spring 2026",
@@ -3171,7 +3306,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q1",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q1",
+  "url": "past_exams-6.html#exam2-s26-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3180,7 +3315,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q2",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q2",
+  "url": "past_exams-6.html#exam2-s26-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3189,7 +3324,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q3",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q3",
+  "url": "past_exams-6.html#exam2-s26-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3198,7 +3333,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q4",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q4",
+  "url": "past_exams-6.html#exam2-s26-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3207,7 +3342,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q5",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q5",
+  "url": "past_exams-6.html#exam2-s26-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3216,7 +3351,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q6",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q6",
+  "url": "past_exams-6.html#exam2-s26-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3225,7 +3360,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q7",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q7",
+  "url": "past_exams-6.html#exam2-s26-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3234,7 +3369,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q8",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q8",
+  "url": "past_exams-6.html#exam2-s26-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3243,7 +3378,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q9",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q9",
+  "url": "past_exams-6.html#exam2-s26-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -3252,7 +3387,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q10",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q10",
+  "url": "past_exams-6.html#exam2-s26-q10",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -3261,16 +3396,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q11",
   "level": "2",
-  "url": "past_exams-5.html#exam2-s26-q11",
+  "url": "past_exams-6.html#exam2-s26-q11",
   "type": "Exercise",
   "number": "11",
   "title": "",
   "body": " A company sells a product at price dollars. The number of units sold depends on the price. The revenue is . When the price is , the number of units sold is . It is also known that .   In this context, what does mean? Use units in giving your one-sentence explanation.    Compute .    Interpret the meaning of the sign of .    Assuming that the company wishes to maximize revenue, should the company raise or lower the price at ? Explain briefly.         means that for each $1 increase in price at , unit sales decrease by 18 units (units per dollar).     so that     Since , revenue is increasing at . This means a small price increase will raise revenue.    To maximize revenue, since , the company should raise the price (slightly).     "
 },
 {
-  "id": "past_exams-6",
+  "id": "past_exams-7",
   "level": "1",
-  "url": "past_exams-6.html",
+  "url": "past_exams-7.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 2 - Fall 2025",
@@ -3279,7 +3414,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q1",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q1",
+  "url": "past_exams-7.html#exam2-f25-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3288,7 +3423,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q2",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q2",
+  "url": "past_exams-7.html#exam2-f25-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3297,7 +3432,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q3",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q3",
+  "url": "past_exams-7.html#exam2-f25-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3306,7 +3441,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q4",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q4",
+  "url": "past_exams-7.html#exam2-f25-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3315,7 +3450,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q5",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q5",
+  "url": "past_exams-7.html#exam2-f25-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3324,7 +3459,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q6",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q6",
+  "url": "past_exams-7.html#exam2-f25-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3333,7 +3468,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q7",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q7",
+  "url": "past_exams-7.html#exam2-f25-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3342,16 +3477,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q8",
   "level": "2",
-  "url": "past_exams-6.html#exam2-f25-q8",
+  "url": "past_exams-7.html#exam2-f25-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
   "body": " Evaluate the derivatives of the following functions:                                This is the definition of for a function . That is, . So, .     "
 },
 {
-  "id": "past_exams-7",
+  "id": "past_exams-8",
   "level": "1",
-  "url": "past_exams-7.html",
+  "url": "past_exams-8.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 2 - Fall 2024",
@@ -3360,7 +3495,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q1",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q1",
+  "url": "past_exams-8.html#exam2-f24-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3369,7 +3504,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q2",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q2",
+  "url": "past_exams-8.html#exam2-f24-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3378,7 +3513,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q3",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q3",
+  "url": "past_exams-8.html#exam2-f24-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3387,7 +3522,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q4",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q4",
+  "url": "past_exams-8.html#exam2-f24-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3396,7 +3531,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q5",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q5",
+  "url": "past_exams-8.html#exam2-f24-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3405,7 +3540,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q6",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q6",
+  "url": "past_exams-8.html#exam2-f24-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3414,16 +3549,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q7",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f24-q7",
+  "url": "past_exams-8.html#exam2-f24-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
   "body": "  Suppose it is known that for a given differentiable function , its local linearization at the point where is given by     What must be the value of ? Why?    Do you expect the value of to be greater than or less than the value of ? Why?    Suppose that you also know that . For near 2, sketch the graph of the local linearization as well as a possible graph of on the axes provided.          since the slope of and its linearization must be equal at .    We expect to be greater than the value of . Since , we know that is decreasing so that as expected. Note: .    Since , the graph of is concave down near . This means the graph of is a line that lies above the graph of near .   A graph is concave down but with a tangent line above it.          "
 },
 {
-  "id": "past_exams-8",
+  "id": "past_exams-9",
   "level": "1",
-  "url": "past_exams-8.html",
+  "url": "past_exams-9.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 3 - Spring 2026",
@@ -3432,7 +3567,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q1",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q1",
+  "url": "past_exams-9.html#exam3-s26-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3441,7 +3576,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q2",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q2",
+  "url": "past_exams-9.html#exam3-s26-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3450,7 +3585,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q3",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q3",
+  "url": "past_exams-9.html#exam3-s26-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3459,7 +3594,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q4",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q4",
+  "url": "past_exams-9.html#exam3-s26-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3468,7 +3603,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q5",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q5",
+  "url": "past_exams-9.html#exam3-s26-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3477,7 +3612,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q6",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q6",
+  "url": "past_exams-9.html#exam3-s26-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3486,7 +3621,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q7",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q7",
+  "url": "past_exams-9.html#exam3-s26-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3495,7 +3630,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q8",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q8",
+  "url": "past_exams-9.html#exam3-s26-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3504,7 +3639,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q9",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q9",
+  "url": "past_exams-9.html#exam3-s26-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -3513,7 +3648,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q10",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q10",
+  "url": "past_exams-9.html#exam3-s26-q10",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -3522,7 +3657,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q11",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q11",
+  "url": "past_exams-9.html#exam3-s26-q11",
   "type": "Exercise",
   "number": "11",
   "title": "",
@@ -3531,16 +3666,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q12",
   "level": "2",
-  "url": "past_exams-8.html#exam3-s26-q12",
+  "url": "past_exams-9.html#exam3-s26-q12",
   "type": "Exercise",
   "number": "12",
   "title": "",
   "body": " Determine the dimensions of the rectangle of largest area that can be inscribed in the 3-4-5 right triangle shown in .  A rectangle inscribed in a 3-4-5 triangle.   Graph of the line from (0, 4) to (3, 0), forming a triangle in the first quadrant. A shaded rectangle is inscribed under the line with width about 1.75 and height about 1.6       We maximize since the line is described by and the value of is positive in the diagram so that would give the width of the rectangle. To maximize we find which is 0 when . This is a local maximum so that the optimal dimensions are a base width of and a height of .   "
 },
 {
-  "id": "past_exams-9",
+  "id": "past_exams-10",
   "level": "1",
-  "url": "past_exams-9.html",
+  "url": "past_exams-10.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 3 - Fall 2025",
@@ -3549,7 +3684,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q1",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q1",
+  "url": "past_exams-10.html#exam3-f25-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3558,7 +3693,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q2",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q2",
+  "url": "past_exams-10.html#exam3-f25-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3567,7 +3702,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q3",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q3",
+  "url": "past_exams-10.html#exam3-f25-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3576,7 +3711,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q4",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q4",
+  "url": "past_exams-10.html#exam3-f25-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3585,7 +3720,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q5",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q5",
+  "url": "past_exams-10.html#exam3-f25-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3594,7 +3729,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q6",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q6",
+  "url": "past_exams-10.html#exam3-f25-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3603,7 +3738,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q7",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q7",
+  "url": "past_exams-10.html#exam3-f25-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3612,7 +3747,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q8",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q8",
+  "url": "past_exams-10.html#exam3-f25-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3621,16 +3756,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q9",
   "level": "2",
-  "url": "past_exams-9.html#exam3-f25-q9",
+  "url": "past_exams-10.html#exam3-f25-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
   "body": " The graph of is given in .  A graph of .   Graph of a smooth curve with a local minimum near x = -2, a local maximum near x = 1, and another local minimum near x = 2 where the curve touches the x-axis before rising sharply.      If and are critical numbers of , determine if each is a local minimum, local maximum, neither, or if more information is needed.    Identify the -value(s) for which has an inflection point.         gives a local maximum since . gives a local minimum since .    There are inflection points at and since changes sign.     "
 },
 {
-  "id": "past_exams-10",
+  "id": "past_exams-11",
   "level": "1",
-  "url": "past_exams-10.html",
+  "url": "past_exams-11.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 3 - Fall 2024",
@@ -3639,7 +3774,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q1",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q1",
+  "url": "past_exams-11.html#exam3-f24-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3648,7 +3783,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q2",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q2",
+  "url": "past_exams-11.html#exam3-f24-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3657,7 +3792,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q3",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q3",
+  "url": "past_exams-11.html#exam3-f24-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3666,7 +3801,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q4",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q4",
+  "url": "past_exams-11.html#exam3-f24-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3675,7 +3810,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q5",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q5",
+  "url": "past_exams-11.html#exam3-f24-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3684,7 +3819,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q6",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q6",
+  "url": "past_exams-11.html#exam3-f24-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3693,7 +3828,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q7",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q7",
+  "url": "past_exams-11.html#exam3-f24-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3702,7 +3837,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q8",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q8",
+  "url": "past_exams-11.html#exam3-f24-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3711,7 +3846,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q9",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f24-q9",
+  "url": "past_exams-11.html#exam3-f24-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
