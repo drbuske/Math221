@@ -276,7 +276,7 @@ Approximate distance:
 <m>101.8</m> feet.
 </p>
 </li>
-<li> We use a left sum to find an upper bound:
+<li> <p> We use a left sum to find an upper bound:</p>
 <m>
 L_4
 =

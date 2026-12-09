@@ -8,7 +8,7 @@
     <title>Course Information</title>
 
     <p>
-      This is the syllabus for <term>Calculus 1 (MATH 221)</term> for Fall 2026.
+      This is the syllabus for <term>Calculus 1 (MATH 221)</term> for Spring 2027.
       It is a 4-credit course offered through St. Cloud State University.
       <!-- use a description list (dl) for short items -->
       <dl>
@@ -33,27 +33,27 @@
 
 <row>
 <cell> Mondays </cell> 
-<cell> 11:00-11:50, 1:00-2:50 </cell>   
+<cell> 9:00-9:50, 1:00-1:50 </cell>   
 </row>
 
 <row>
 <cell> Tuesdays </cell> 
-<cell> 2:00-2:50 </cell>   
+<cell> 9:00-9:50, 12:00-12:50 </cell>   
 </row>
 
 <row>
 <cell> Wednesdays </cell> 
-<cell> 9:00-10:50 </cell>   
+<cell>  </cell>   
 </row>
 
 <row>
 <cell> Thursdays </cell> 
-<cell> 1:00-2:50 </cell>   
+<cell> 8:00-9:50, 1:00-1:50</cell>   
 </row>
 
 <row>
 <cell> Fridays </cell> 
-<cell> 11:00-11:50 </cell>  
+<cell> 8:00-9:50, 1:00-1:50 </cell>  
 </row>
 
 </tabular>
@@ -70,7 +70,7 @@
           <title>Class Meetings</title>
 
           <p>
-            Attendance and active participation in class is strongly correlated to academic success.  Roughly half of each class meeting will be spent in active learning activities that cannot be easily replaced by watching a video or reading a book.  So you will find attending class to be quite important, useful, and (if all goes well) fun!     
+            Attendance and active participation in class is strongly correlated to academic success.  In-class group quizzes will take place once per week.  Roughly half of each class meeting will be spent in active learning activities that cannot be easily replaced by watching a video or reading a book.  So you will find attending class to be quite important, useful, and (if all goes well) fun!     
           </p>
 
           <!-- <table xml:id="MeetingDates" >
@@ -165,14 +165,14 @@
               </li>
               <li>
                 <p>
-                 You will need to purchase an inexpensive course packet at the Husky Bookstore with notes and daily activities and bring it to class each day.  If you have an electronic tablet, you may not need to purchase a course packet.  A .pdf copy of this packet will be posted on D2L Brightspace if you wish to print yourself rather than purchase.  <em>Obtaining this packet during the first week of class is expected. </em>
+                 You will need to purchase an inexpensive course packet at the Husky Bookstore with notes and daily activities and bring it to class each day.  <em>Obtaining this packet during the first week of class is expected. </em>
                 </p>
               </li>
             </ul>   
           </p>
 
           <p>
-            Course materials beyond the textbook and course packet can be found at <url href="https://drbuske.github.io/Math221/course/frontmatter.html">https://drbuske.github.io/Math221/course/</url>.  There you will find items that include the course syllabus, daily prep assignments, answers to activities from the textbook, and practice exams.  
+            Course materials beyond the textbook and course packet can be found at <url href="https://drbuske.github.io/Math221/course/frontmatter.html">https://drbuske.github.io/Math221/course/</url>.  There you will find items that include the course syllabus, daily prep assignments, answers to activities from the textbook, and practice exams from prior semesters.  
           </p>
             
           <p>
@@ -183,9 +183,9 @@
             Electronic homework will be done via the <url href="http://www.myopenmath.com" visual="MyOpenMath"/> platform located at <url href="http://www.myopenmath.com" visual="http://www.myopenmath.com"/>.  A free account can be attained by using any email address and choosing a password.  Please use your real name as grades need to be manually transferred to D2L.  
           </p>
 
-          <p>Course ID: <term>332792</term></p>
+          <p>Course ID: <term>355968</term></p>
 
-          <p>Enrollment key: <term>Buske221F26</term></p>
+          <p>Enrollment key: <term>Buske221Sp27</term></p>
         </li>
       </dl>
     </p>
@@ -195,7 +195,7 @@
       <title>Tips for Success</title>
 
       <p>
-        Engage your peers.  Engage your instructor.  Engage your Learning Assistant(s).  Your success is in their best interest too!  Mathematics is a discipline that benefits greatly from working together in gaining a deep understanding.  
+        Engage your peers.  Engage your instructor.  Engage your Learning Assistant.  Engage the math tutors in CH 224.  Your success is in their best interest too!  Mathematics is a discipline that benefits greatly from working together in gaining a deep understanding.  
       </p>
       <p>
       Practice.  <em>Do</em> math.  Watching others do math is a passive activity with far less value than attempting to solve problems. We learn from our mistakes and struggles.  If it were easy, everyone would do it and it would have less value. Remember the rule of thumb – expect to study 2-3 hours outside of class for every hour in class.  That means 8-12 hours per week of study out of class!   
@@ -278,7 +278,7 @@
     </row>
 
     <row>
-      <cell><alert>8/24</alert></cell>
+      <cell><alert>1/11</alert></cell>
       <cell>1.1 </cell>
       <cell>1.1</cell>
       <!-- <cell>1.3 Computation with Sage</cell> -->
@@ -287,17 +287,17 @@
     </row>
 
     <row>
-      <cell><alert>8/31</alert></cell>
-      <cell>1.3</cell>
+      <cell><alert>1/18</alert></cell>
+      <cell><em>No Class</em></cell>
       <cell>1.3</cell>
       <!-- <cell>2.3 The span of a set of vectors</cell> -->
-      <cell>1.4</cell>
+      <cell>1.3</cell>
       <cell>1.4</cell>
     </row>
 
     <row>
-      <cell><alert>9/7</alert></cell>
-      <cell><em>No Class</em></cell>
+      <cell><alert>1/25</alert></cell>
+      <cell>1.4</cell>
       <cell>1.5</cell>
       <!-- <cell>1.5</cell> -->
       <cell>1.5</cell>
@@ -305,7 +305,7 @@
     </row>
 
     <row>
-      <cell><alert>9/14</alert></cell>
+      <cell><alert>2/1</alert></cell>
       <cell>1.6</cell>
       <cell>1.7</cell>
       <!-- <cell><alert>Review &amp; Exam 3</alert></cell> -->
@@ -314,17 +314,17 @@
     </row>
 
     <row>
-      <cell><alert>9/21</alert></cell>
-      <cell>Exam 1</cell>
+      <cell><alert>2/8</alert></cell>
       <cell>1.8</cell>
+      <cell>Exam 1</cell>
       <!-- <cell>5.1 Definition of vector spaces</cell> -->
       <cell>2.1</cell>
-      <cell>2.1</cell>
+      <cell>2.1+2.2</cell>
     </row>
 
     <row>
-      <cell><alert>9/28</alert></cell>
-      <cell>2.2</cell>
+      <cell><alert>2/15</alert></cell>
+      <cell><em>No Class</em></cell>
       <cell>2.3</cell>
       <!-- <cell>6.1 The dot product</cell> -->
       <cell>2.3</cell>
@@ -332,7 +332,7 @@
     </row>
 
     <row>
-      <cell><alert>10/5</alert></cell>
+      <cell><alert>2/22</alert></cell>
       <cell>2.5</cell>
       <cell>2.5</cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
@@ -341,34 +341,43 @@
     </row>
 
         <row>
-      <cell><alert>10/12</alert></cell>
+      <cell><alert>3/1</alert></cell>
       <cell><em>No Class</em></cell>
-      <cell>2.7</cell>
+      <cell><em>No Class</em></cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
-      <cell>2.7</cell>
-      <cell>3.1</cell>
+      <cell><em>No Class</em></cell>
+      <cell><em>No Class</em></cell>
     </row>
 
       <row>
-      <cell><alert>10/19</alert></cell>
-      <cell>Exam 2</cell>
-      <cell>3.1</cell>
+      <cell><alert>3/8</alert></cell>
+      <cell>2.7</cell>
+      <cell>2.7</cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
-      <cell>3.2</cell>
-      <cell>3.2</cell>
+      <cell>3.1</cell>
+      <cell>3.1</cell>
     </row>
 
      <row>
-      <cell><alert>10/26</alert></cell>
+      <cell><alert>3/15</alert></cell>
+      <cell>Exam 2</cell>
+      <cell>3.2</cell>
+      <!-- <cell>6.5 Orthogonal least squares</cell> -->
+      <cell>3.2</cell>
       <cell>3.3</cell>
+    </row>
+
+    <row>
+      <cell><alert>3/22</alert></cell>
       <cell>3.3</cell>
+      <cell><em>No Class</em></cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
       <cell>3.5</cell>
       <cell>3.5</cell>
     </row>
 
       <row>
-      <cell><alert>11/2</alert></cell>
+      <cell><alert>3/29</alert></cell>
       <cell>3.6</cell>
       <cell>3.6</cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
@@ -377,7 +386,7 @@
     </row>
 
       <row>
-      <cell><alert>11/9</alert></cell>
+      <cell><alert>4/5</alert></cell>
       <cell>4.2</cell>
       <cell>4.2</cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
@@ -386,7 +395,7 @@
     </row>
 
      <row>
-      <cell><alert>11/16</alert></cell>
+      <cell><alert>4/12</alert></cell>
       <cell>4.3</cell>
       <cell>4.4</cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
@@ -395,21 +404,21 @@
     </row>
 
          <row>
-      <cell><alert>11/23</alert></cell>
+      <cell><alert>4/19</alert></cell>
       <cell>5.1</cell>
       <cell>5.2</cell>
       <!-- <cell>6.5 Orthogonal least squares</cell> -->
-      <cell><em>No Class</em></cell>
-      <cell><em>No Class</em></cell>
+      <cell>5.2</cell>
+      <cell>5.3</cell>
     </row>
 
       <row>
-      <cell><alert>11/30</alert></cell>
-      <cell>5.2</cell>
-      <cell>5.3</cell>
-      <!-- <cell>6.5 Orthogonal least squares</cell> -->
+      <cell><alert>4/26</alert></cell>
       <cell>5.3</cell>
       <cell>Review</cell>
+      <!-- <cell>6.5 Orthogonal least squares</cell> -->
+      <cell></cell>
+      <cell></cell>
     </row>
 
   </tabular>
@@ -430,38 +439,38 @@
 
 <row>
 <cell> Exam 1 </cell> 
-<cell> September 21 </cell> 
+<cell> February 9 </cell> 
 <cell> Sections 1.1-1.7 </cell>     
 </row>
 
 <row>
 <cell> Gateway Exam 1 </cell> 
-<cell> September 28 </cell> 
+<cell> February 16 </cell> 
 <cell> Limits </cell>     
 </row>
 
 
 <row>
 <cell> Exam 2 </cell> 
-<cell> October 19 </cell>  
+<cell> March 15 </cell>  
 <cell> Sections 1.8-2.7 </cell>  
 </row>
 
 <row>
-<cell> Gatewway Exam 2 </cell> 
-<cell> October 29 </cell>  
+<cell> Gateway Exam 2 </cell> 
+<cell> March 25 </cell>  
 <cell> Differentiation </cell>  
 </row>
 
 <row>
 <cell> Exam 3 </cell> 
-<cell> November 12 </cell> 
+<cell> April 8 </cell> 
 <cell> Sections 3.1-3.3, 3.5-4.2 </cell>  
 </row>
 
 <row>
 <cell> Final Exam </cell> 
-<cell> See <url href="https://www.stcloudstate.edu/registrar/registration/finals.aspx">SCSU final exam schedule</url> </cell> 
+<cell> See <url href="https://www.stcloudstate.edu/registrar/registration/finals.aspx">SCSU final exam schedule</url> (10 AM section - Wednesday, May 5, 9:55-12:10; 2 PM section - Monday, May 3, 12:20-2:35 PM)</cell> 
 <cell> 1.1-3.3, 3.5-5.3 </cell> 
 </row>
 
@@ -487,7 +496,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 
 <row>
 <cell> Daily Prep (incl. homework) </cell> 
-<cell> 60-120 minutes </cell>    
+<cell> 120+ minutes </cell>    
 </row>
 
 <row>
@@ -530,8 +539,8 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
   <p> Associated with the course is an open source (FREE) electronic homework system (MyOpenMath).  We will use this for MOMwork.  To access this, use the link <url href="https://www.myopenmath.com/" visual="https://www.myopenmath.com/"/>.
   </p> 
 
-      <p>Course ID: <alert>332792</alert></p>
-      <p>Enrollment Key: <alert>Buske221F26</alert></p>
+      <p>Course ID: <alert>355968</alert></p>
+      <p>Enrollment Key: <alert>Buske221Sp27</alert></p>
       </li>
 
       <li>
@@ -559,6 +568,11 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 <row header="no" bottom="medium" top="medium">
 <cell> <alert>Points</alert> </cell>
 <cell> <alert>Description</alert> </cell>
+</row>
+
+<row>
+<cell> 0  </cell> 
+<cell> Unattempted.  </cell>     
 </row>
 
 <row>
@@ -594,7 +608,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
       <li>
         <title>Grading</title>
         <p>
-          I will use my best professional judgment in determining grades. While many courses utilize 90%, 80%, 70%, and 60% as cutoffs for A, B, C, and D grades, these will serve only as guidelines.  Averages above these marks will guarantee these grades but lower marks may earn higher final grades.  
+          I will use my best professional judgment in determining grades. I intend to use 90%, 80%, 70%, and 60% as cutoffs for A, B, C, and D grades respectively.  Overall averages above these marks will guarantee these grades but lower marks may earn higher final grades.  Shaded grading (+ or -) will be utilized for roughly the top 2% and bottom 2% of each grade range.  
         </p>
 
         <table xml:id="GradeWeights" >
@@ -612,7 +626,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 
 <row>
 <cell> MOMwork (MyOpenMath) </cell> 
-<cell> 25% </cell>     
+<cell> 20% </cell>     
 </row>
 
 <row>
@@ -627,7 +641,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 
 <row>
 <cell> Written Exams (3) </cell> 
-<cell> 27% </cell>  
+<cell> 30% </cell>  
 </row>
 
 <row>
@@ -637,7 +651,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 
 <row>
 <cell> Final Exam </cell> 
-<cell> 12% </cell>  
+<cell> 14% </cell>  
 </row>
 
 </tabular>
@@ -669,7 +683,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 
     <alert>What is with the Learning Assistants</alert>
     <p>
-      We are very fortunate to have a Learning Assistant supporting our class this semester.  They will help facilitate many of our team activities during class and with oral exams.  They are a key resource to which you can turn to for help in addition to your instructor.  They are also available in the tutor lab (see D2L for schedule).  
+      We are very fortunate to have a Learning Assistant supporting our class this semester.  They will help facilitate many of our team activities during class and with oral exams.  They are a key resource to which you can turn to for help in addition to your instructor.  They are also available in the tutor lab in CH 224 (see D2L for schedule).  
     </p>
 
     <p>
@@ -678,7 +692,7 @@ To be successful, sufficient time will need to be dedicated to your studies.  St
 
     <alert>Is tutoring available?</alert>
     <p>
-      Yes.  FREE tutoring is available.  See D2L announcements for details. 
+      Yes.  FREE tutoring in CH 224 is available.  See D2L announcements for details. 
     </p>
 
     <p>
