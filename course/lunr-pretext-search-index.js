@@ -3300,13 +3300,121 @@ var ptx_lunr_docs = [
   "url": "past_exams-6.html",
   "type": "Handout",
   "number": "",
+  "title": "Exam 2 - Fall 2026",
+  "body": " Exam 2 - Fall 2026   Topics  1.8-2.7  Be sure to try each question before looking at the solutions.   Questions    A differentiable function satisfies and . Define .   Calculate .    State whether is increasing or decreasing on an interval that includes . Defend your choice.         Using the quotient rule, Thus     Since  is increasing on an interval around .        Suppose and satisfy . Define At the point :   Calculate .    Use the chain rule to find .    Determine whether is increasing or decreasing as increases through .         Differentiate implicitly: Hence At ,     Differentiate : Substituting , , and ,     Since  is increasing as increases through .        Consider the curve    Graph of .   A graph showing x squared plus sin(y) equal to 2.      Find .    Find the slope of the curve at the point     Find the equation of the tangent line at     Determine whether the curve is increasing or decreasing at Explain your reasoning.        Differentiate implicitly: Hence     At , Therefore which is undefined.    Because the slope is undefined (and approaches infinity as gets closer to 1), the tangent line is vertical:     The curve is neither increasing nor decreasing at this point; it has a vertical tangent.        A function is invertible. At the point on the graph of , the tangent line has slope .    What point lies on the graph of ?    What is the slope of the tangent line to at that point?         Since the inverse passes through     Using the inverse derivative formula, Thus the slope is          A function is one-to-one. Information about is given in .   Information about and at various values of .         1  4  2    3  7  5    5  10  8       Find .    Find .    Find the equation of the tangent line to at .    Explain why the slope of this tangent line is related to the slope of the tangent line to at .         Since           The point is and the slope is . Thus     The graph of is the reflection of the graph of across the line . Reflection interchanges rise and run, so slopes become reciprocals.         Suppose a differentiable function satisfies Let Find and determine if is increasing or decreasing on an interval around .    Using the chain rule, Therefore Since  is decreasing near .      Two functions are given:    At , which function is increasing more rapidly?    At , which function is increasing more rapidly?          Differentiate: At , and Therefore is increasing more rapidly.    At , and Therefore is increasing more rapidly.        The graph of an unknown function is shown in . Assume the pattern shown continues to both the left and right.   Graph of where the pattern is assumed to continue.   A graph with an unknown pattern.      If ever equal to 0?    Is periodic?    If is periodic, what is the period? If it is not periodic, why not?    At which -values, if any, does fail to exist?    At what -values would the maximum value(s) of exist?    On what interval(s) is ?    On what interval(s) is increasing?        Yes. where the graph has horizontal tangents.    Yes. The slope repeats.     . he period of equals the period of .    Odd integer multiples of . fails to exist at corners, cusps, vertical tangents, or discontinuities.    At even integer multiples of . The maximum values of occur where the graph has the largest positive slope.     . wherever the graph is concave down.     . is increasing wherever the graph is concave up.        Let    Find the tangent line to at .    Use your tangent line to estimate Is your estimate likely an overestimate or underestimate? Explain.          At , So the tangent line is given by     Using the tangent line, Thus Since the graph is concave down, so the tangent line gives an overestimate.        A differentiable periodic function satisfies for every real number . Suppose . Which of the following must be true?         Correct. Since , differentiating both sides gives . Therefore, .         No. The derivative of a differentiable periodic function is also periodic with the same period. Therefore, .         No. Periodicity guarantees that , but knowing does not determine the value of .         No. The derivative gives the instantaneous rate of change of the function at , not the value of the function.         gives values of two differentiable functions and and their derivatives. Evaluate each quantity.   Information about , , and at various values of .           1  2  5  3  -1    2  4  6  1  2    3  1  -2  5  4                                                         At ,         "
+},
+{
+  "id": "exam2-f26-q1",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q1",
+  "type": "Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A differentiable function satisfies and . Define .   Calculate .    State whether is increasing or decreasing on an interval that includes . Defend your choice.         Using the quotient rule, Thus     Since  is increasing on an interval around .     "
+},
+{
+  "id": "exam2-f26-q2",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q2",
+  "type": "Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Suppose and satisfy . Define At the point :   Calculate .    Use the chain rule to find .    Determine whether is increasing or decreasing as increases through .         Differentiate implicitly: Hence At ,     Differentiate : Substituting , , and ,     Since  is increasing as increases through .     "
+},
+{
+  "id": "exam2-f26-q3",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q3",
+  "type": "Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Consider the curve    Graph of .   A graph showing x squared plus sin(y) equal to 2.      Find .    Find the slope of the curve at the point     Find the equation of the tangent line at     Determine whether the curve is increasing or decreasing at Explain your reasoning.        Differentiate implicitly: Hence     At , Therefore which is undefined.    Because the slope is undefined (and approaches infinity as gets closer to 1), the tangent line is vertical:     The curve is neither increasing nor decreasing at this point; it has a vertical tangent.     "
+},
+{
+  "id": "exam2-f26-q4",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q4",
+  "type": "Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A function is invertible. At the point on the graph of , the tangent line has slope .    What point lies on the graph of ?    What is the slope of the tangent line to at that point?         Since the inverse passes through     Using the inverse derivative formula, Thus the slope is       "
+},
+{
+  "id": "exam2-f26-q5",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q5",
+  "type": "Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  A function is one-to-one. Information about is given in .   Information about and at various values of .         1  4  2    3  7  5    5  10  8       Find .    Find .    Find the equation of the tangent line to at .    Explain why the slope of this tangent line is related to the slope of the tangent line to at .         Since           The point is and the slope is . Thus     The graph of is the reflection of the graph of across the line . Reflection interchanges rise and run, so slopes become reciprocals.      "
+},
+{
+  "id": "exam2-f26-q6",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q6",
+  "type": "Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Suppose a differentiable function satisfies Let Find and determine if is increasing or decreasing on an interval around .    Using the chain rule, Therefore Since  is decreasing near .   "
+},
+{
+  "id": "exam2-f26-q7",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q7",
+  "type": "Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Two functions are given:    At , which function is increasing more rapidly?    At , which function is increasing more rapidly?          Differentiate: At , and Therefore is increasing more rapidly.    At , and Therefore is increasing more rapidly.     "
+},
+{
+  "id": "exam2-f26-q8",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q8",
+  "type": "Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  The graph of an unknown function is shown in . Assume the pattern shown continues to both the left and right.   Graph of where the pattern is assumed to continue.   A graph with an unknown pattern.      If ever equal to 0?    Is periodic?    If is periodic, what is the period? If it is not periodic, why not?    At which -values, if any, does fail to exist?    At what -values would the maximum value(s) of exist?    On what interval(s) is ?    On what interval(s) is increasing?        Yes. where the graph has horizontal tangents.    Yes. The slope repeats.     . he period of equals the period of .    Odd integer multiples of . fails to exist at corners, cusps, vertical tangents, or discontinuities.    At even integer multiples of . The maximum values of occur where the graph has the largest positive slope.     . wherever the graph is concave down.     . is increasing wherever the graph is concave up.     "
+},
+{
+  "id": "exam2-f26-q9",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q9",
+  "type": "Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  Let    Find the tangent line to at .    Use your tangent line to estimate Is your estimate likely an overestimate or underestimate? Explain.          At , So the tangent line is given by     Using the tangent line, Thus Since the graph is concave down, so the tangent line gives an overestimate.     "
+},
+{
+  "id": "exam2-f26-q10",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q10",
+  "type": "Exercise",
+  "number": "10",
+  "title": "",
+  "body": "  A differentiable periodic function satisfies for every real number . Suppose . Which of the following must be true?         Correct. Since , differentiating both sides gives . Therefore, .         No. The derivative of a differentiable periodic function is also periodic with the same period. Therefore, .         No. Periodicity guarantees that , but knowing does not determine the value of .         No. The derivative gives the instantaneous rate of change of the function at , not the value of the function.     "
+},
+{
+  "id": "exam2-f26-q11",
+  "level": "2",
+  "url": "past_exams-6.html#exam2-f26-q11",
+  "type": "Exercise",
+  "number": "11",
+  "title": "",
+  "body": "   gives values of two differentiable functions and and their derivatives. Evaluate each quantity.   Information about , , and at various values of .           1  2  5  3  -1    2  4  6  1  2    3  1  -2  5  4                                                         At ,      "
+},
+{
+  "id": "past_exams-7",
+  "level": "1",
+  "url": "past_exams-7.html",
+  "type": "Handout",
+  "number": "",
   "title": "Exam 2 - Spring 2026",
   "body": " Exam 2 - Spring 2026   Topics  1.8-2.7  Be sure to try each question before looking at the solutions.   Questions   Two differentiable functions and are graphed below near . Note: These graphs are symmetric about a horizontal line defined where they intersect.  The graphs of and .          Without formulas, determine the sign (positive, negative, or zero) of . Explain using the product rule and the picture.    Determine the sign of . Explain using the quotient rule and the picture.        At , the graph shows:  Note that The first term is positive (positive slope times positive value). The second term is negative (positive times negative). Since, and , the first (positive) term dominates.    Note that The denominator is positive. In the numerator, and is also positive since . Adding these is positive. Hence the fraction is also positive.       The function is strictly increasing and differentiable. Its graph and a tangent line at are shown in . The slope of the tangent line is . Let . Compute .  Graph a function and its tangent line at .          Slope of tangent to at is Since ,      Let . Compute and then evaluate (exact value only).    so that      A function is differentiable and satisfies and .   Find the linearization at .    Use to estimate .    If you are told , explain in one sentence whether your estimate in (b) is likely an overestimate or underestimate of .                   If , is likely concave up near . The tangent line then lies below the curve, so the linear approximation is an underestimate.        Compute each derivative.                                 Use the quotient rule:         The height (in meters) of water in a tank is decreasing at a rate of m\/min. The water temperature (in C) changes with height according to    Compute at the instant the water is 2 m deep.    Interpret your answer with units in one sentence.         From the chain rule,     The water temperature is decreasing at a rate of         Find the equation of the tangent line to the curve at the ordered pair .  A graph of .   The graph of a given ellipse and the ordered pair at (2,1).      Differentiate: Group terms:  At : Tangent line:       You know that at ,   Let and .    Compute .    Compute .    Explain in one sentence whether is increasing or decreasing at .        We have     We have     Since ,        The graph of a periodic function is shown. Which of the following is most likely to represent ? [Check the appropriate box(es).]  A graph of which is periodic.   The graph of a periodic function.                                                                                                               A function and its derivative take the values given in . If , compute .   Values of and at various values.          0  1  2        2  1  0        1  0  2          Note that At : From the table: . So      A company sells a product at price dollars. The number of units sold depends on the price. The revenue is . When the price is , the number of units sold is . It is also known that .   In this context, what does mean? Use units in giving your one-sentence explanation.    Compute .    Interpret the meaning of the sign of .    Assuming that the company wishes to maximize revenue, should the company raise or lower the price at ? Explain briefly.         means that for each $1 increase in price at , unit sales decrease by 18 units (units per dollar).     so that     Since , revenue is increasing at . This means a small price increase will raise revenue.    To maximize revenue, since , the company should raise the price (slightly).        "
 },
 {
   "id": "exam2-s26-q1",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q1",
+  "url": "past_exams-7.html#exam2-s26-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3315,7 +3423,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q2",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q2",
+  "url": "past_exams-7.html#exam2-s26-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3324,7 +3432,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q3",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q3",
+  "url": "past_exams-7.html#exam2-s26-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3333,7 +3441,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q4",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q4",
+  "url": "past_exams-7.html#exam2-s26-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3342,7 +3450,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q5",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q5",
+  "url": "past_exams-7.html#exam2-s26-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3351,7 +3459,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q6",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q6",
+  "url": "past_exams-7.html#exam2-s26-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3360,7 +3468,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q7",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q7",
+  "url": "past_exams-7.html#exam2-s26-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3369,7 +3477,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q8",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q8",
+  "url": "past_exams-7.html#exam2-s26-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3378,7 +3486,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q9",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q9",
+  "url": "past_exams-7.html#exam2-s26-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -3387,7 +3495,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q10",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q10",
+  "url": "past_exams-7.html#exam2-s26-q10",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -3396,16 +3504,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-s26-q11",
   "level": "2",
-  "url": "past_exams-6.html#exam2-s26-q11",
+  "url": "past_exams-7.html#exam2-s26-q11",
   "type": "Exercise",
   "number": "11",
   "title": "",
   "body": " A company sells a product at price dollars. The number of units sold depends on the price. The revenue is . When the price is , the number of units sold is . It is also known that .   In this context, what does mean? Use units in giving your one-sentence explanation.    Compute .    Interpret the meaning of the sign of .    Assuming that the company wishes to maximize revenue, should the company raise or lower the price at ? Explain briefly.         means that for each $1 increase in price at , unit sales decrease by 18 units (units per dollar).     so that     Since , revenue is increasing at . This means a small price increase will raise revenue.    To maximize revenue, since , the company should raise the price (slightly).     "
 },
 {
-  "id": "past_exams-7",
+  "id": "past_exams-8",
   "level": "1",
-  "url": "past_exams-7.html",
+  "url": "past_exams-8.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 2 - Fall 2025",
@@ -3414,7 +3522,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q1",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q1",
+  "url": "past_exams-8.html#exam2-f25-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3423,7 +3531,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q2",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q2",
+  "url": "past_exams-8.html#exam2-f25-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3432,7 +3540,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q3",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q3",
+  "url": "past_exams-8.html#exam2-f25-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3441,7 +3549,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q4",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q4",
+  "url": "past_exams-8.html#exam2-f25-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3450,7 +3558,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q5",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q5",
+  "url": "past_exams-8.html#exam2-f25-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3459,7 +3567,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q6",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q6",
+  "url": "past_exams-8.html#exam2-f25-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3468,7 +3576,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q7",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q7",
+  "url": "past_exams-8.html#exam2-f25-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3477,16 +3585,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f25-q8",
   "level": "2",
-  "url": "past_exams-7.html#exam2-f25-q8",
+  "url": "past_exams-8.html#exam2-f25-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
   "body": " Evaluate the derivatives of the following functions:                                This is the definition of for a function . That is, . So, .     "
 },
 {
-  "id": "past_exams-8",
+  "id": "past_exams-9",
   "level": "1",
-  "url": "past_exams-8.html",
+  "url": "past_exams-9.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 2 - Fall 2024",
@@ -3495,7 +3603,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q1",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q1",
+  "url": "past_exams-9.html#exam2-f24-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3504,7 +3612,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q2",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q2",
+  "url": "past_exams-9.html#exam2-f24-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3513,7 +3621,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q3",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q3",
+  "url": "past_exams-9.html#exam2-f24-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3522,7 +3630,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q4",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q4",
+  "url": "past_exams-9.html#exam2-f24-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3531,7 +3639,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q5",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q5",
+  "url": "past_exams-9.html#exam2-f24-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3540,7 +3648,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q6",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q6",
+  "url": "past_exams-9.html#exam2-f24-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3549,16 +3657,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam2-f24-q7",
   "level": "2",
-  "url": "past_exams-8.html#exam2-f24-q7",
+  "url": "past_exams-9.html#exam2-f24-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
   "body": "  Suppose it is known that for a given differentiable function , its local linearization at the point where is given by     What must be the value of ? Why?    Do you expect the value of to be greater than or less than the value of ? Why?    Suppose that you also know that . For near 2, sketch the graph of the local linearization as well as a possible graph of on the axes provided.          since the slope of and its linearization must be equal at .    We expect to be greater than the value of . Since , we know that is decreasing so that as expected. Note: .    Since , the graph of is concave down near . This means the graph of is a line that lies above the graph of near .   A graph is concave down but with a tangent line above it.          "
 },
 {
-  "id": "past_exams-9",
+  "id": "past_exams-10",
   "level": "1",
-  "url": "past_exams-9.html",
+  "url": "past_exams-10.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 3 - Spring 2026",
@@ -3567,7 +3675,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q1",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q1",
+  "url": "past_exams-10.html#exam3-s26-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3576,7 +3684,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q2",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q2",
+  "url": "past_exams-10.html#exam3-s26-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3585,7 +3693,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q3",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q3",
+  "url": "past_exams-10.html#exam3-s26-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3594,7 +3702,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q4",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q4",
+  "url": "past_exams-10.html#exam3-s26-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3603,7 +3711,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q5",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q5",
+  "url": "past_exams-10.html#exam3-s26-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3612,7 +3720,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q6",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q6",
+  "url": "past_exams-10.html#exam3-s26-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3621,7 +3729,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q7",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q7",
+  "url": "past_exams-10.html#exam3-s26-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3630,7 +3738,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q8",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q8",
+  "url": "past_exams-10.html#exam3-s26-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3639,7 +3747,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q9",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q9",
+  "url": "past_exams-10.html#exam3-s26-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
@@ -3648,7 +3756,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q10",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q10",
+  "url": "past_exams-10.html#exam3-s26-q10",
   "type": "Exercise",
   "number": "10",
   "title": "",
@@ -3657,7 +3765,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q11",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q11",
+  "url": "past_exams-10.html#exam3-s26-q11",
   "type": "Exercise",
   "number": "11",
   "title": "",
@@ -3666,16 +3774,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-s26-q12",
   "level": "2",
-  "url": "past_exams-9.html#exam3-s26-q12",
+  "url": "past_exams-10.html#exam3-s26-q12",
   "type": "Exercise",
   "number": "12",
   "title": "",
   "body": " Determine the dimensions of the rectangle of largest area that can be inscribed in the 3-4-5 right triangle shown in .  A rectangle inscribed in a 3-4-5 triangle.   Graph of the line from (0, 4) to (3, 0), forming a triangle in the first quadrant. A shaded rectangle is inscribed under the line with width about 1.75 and height about 1.6       We maximize since the line is described by and the value of is positive in the diagram so that would give the width of the rectangle. To maximize we find which is 0 when . This is a local maximum so that the optimal dimensions are a base width of and a height of .   "
 },
 {
-  "id": "past_exams-10",
+  "id": "past_exams-11",
   "level": "1",
-  "url": "past_exams-10.html",
+  "url": "past_exams-11.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 3 - Fall 2025",
@@ -3684,7 +3792,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q1",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q1",
+  "url": "past_exams-11.html#exam3-f25-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3693,7 +3801,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q2",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q2",
+  "url": "past_exams-11.html#exam3-f25-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3702,7 +3810,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q3",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q3",
+  "url": "past_exams-11.html#exam3-f25-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3711,7 +3819,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q4",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q4",
+  "url": "past_exams-11.html#exam3-f25-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3720,7 +3828,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q5",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q5",
+  "url": "past_exams-11.html#exam3-f25-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3729,7 +3837,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q6",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q6",
+  "url": "past_exams-11.html#exam3-f25-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3738,7 +3846,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q7",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q7",
+  "url": "past_exams-11.html#exam3-f25-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3747,7 +3855,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q8",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q8",
+  "url": "past_exams-11.html#exam3-f25-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3756,16 +3864,16 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f25-q9",
   "level": "2",
-  "url": "past_exams-10.html#exam3-f25-q9",
+  "url": "past_exams-11.html#exam3-f25-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
   "body": " The graph of is given in .  A graph of .   Graph of a smooth curve with a local minimum near x = -2, a local maximum near x = 1, and another local minimum near x = 2 where the curve touches the x-axis before rising sharply.      If and are critical numbers of , determine if each is a local minimum, local maximum, neither, or if more information is needed.    Identify the -value(s) for which has an inflection point.         gives a local maximum since . gives a local minimum since .    There are inflection points at and since changes sign.     "
 },
 {
-  "id": "past_exams-11",
+  "id": "past_exams-12",
   "level": "1",
-  "url": "past_exams-11.html",
+  "url": "past_exams-12.html",
   "type": "Handout",
   "number": "",
   "title": "Exam 3 - Fall 2024",
@@ -3774,7 +3882,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q1",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q1",
+  "url": "past_exams-12.html#exam3-f24-q1",
   "type": "Exercise",
   "number": "1",
   "title": "",
@@ -3783,7 +3891,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q2",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q2",
+  "url": "past_exams-12.html#exam3-f24-q2",
   "type": "Exercise",
   "number": "2",
   "title": "",
@@ -3792,7 +3900,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q3",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q3",
+  "url": "past_exams-12.html#exam3-f24-q3",
   "type": "Exercise",
   "number": "3",
   "title": "",
@@ -3801,7 +3909,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q4",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q4",
+  "url": "past_exams-12.html#exam3-f24-q4",
   "type": "Exercise",
   "number": "4",
   "title": "",
@@ -3810,7 +3918,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q5",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q5",
+  "url": "past_exams-12.html#exam3-f24-q5",
   "type": "Exercise",
   "number": "5",
   "title": "",
@@ -3819,7 +3927,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q6",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q6",
+  "url": "past_exams-12.html#exam3-f24-q6",
   "type": "Exercise",
   "number": "6",
   "title": "",
@@ -3828,7 +3936,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q7",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q7",
+  "url": "past_exams-12.html#exam3-f24-q7",
   "type": "Exercise",
   "number": "7",
   "title": "",
@@ -3837,7 +3945,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q8",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q8",
+  "url": "past_exams-12.html#exam3-f24-q8",
   "type": "Exercise",
   "number": "8",
   "title": "",
@@ -3846,7 +3954,7 @@ var ptx_lunr_docs = [
 {
   "id": "exam3-f24-q9",
   "level": "2",
-  "url": "past_exams-11.html#exam3-f24-q9",
+  "url": "past_exams-12.html#exam3-f24-q9",
   "type": "Exercise",
   "number": "9",
   "title": "",
