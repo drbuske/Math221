@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout>
+  <title>Exam 2 - Fall 2026</title>
+
+<section>
+<title>Topics</title>
+
+    <p>1.8-2.7
+    </p>
+
+    <p>
+      Be sure to try each question before looking at the solutions.
+    </p>
+
+  <exercises xml:id="exercises-f26exam2">
+    <title>Questions</title>
+
+<exercise xml:id="exam2-f26-q1">
+<statement>
+   <p>
+          A differentiable function <m>g</m> satisfies <m>g(1)=2</m> and
+          <m>g'(1)=5</m>.
+          Define <m>\displaystyle h(x) = \frac{g(x)}{x+1}</m>.
+          <ol marker="(a)">
+              <li>
+                  <p>
+                      Calculate <m>h'(1)</m>.
+                  </p>
+              </li>
+   
+              <li>
+                  <p>
+                      State whether <m>h</m> is increasing or decreasing on an
+                      interval that includes <m>x=1</m>.
+                      Defend your choice.
+                  </p>
+              </li>
+          </ol>
+      </p>
+</statement>
+<answer>
+<ol marker="(a)">
+  <li>
+     <p>  Using the quotient rule, <m>\displaystyle h'(x) = \frac{(x+1)g'(x)-g(x)}{(x+1)^{2}}.</m> Thus <m>\displaystyle h'(1) = \frac{2\cdot 5-2}{2^{2}}= \frac{8}{4}= 2.</m> </p>
+  </li>
+  <li>
+    <p> Since <m>h'(1)=2&gt;0,</m> <m>h</m> is increasing on an interval around <m>x=1</m>. 
+    </p>
+  </li>
+</ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q2">
+<statement>
+        <p>
+                    Suppose <m>x</m> and <m>y</m> satisfy <m>x^{2}+y^{2}=25</m>.
+                    Define
+                    <md>
+                        T = x^{2}y.
+                    </md>
+                    At the point <m>(3,4)</m>:
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                Calculate <m>\displaystyle \frac{dy}{dx}</m>.
+                            </p>
+                        </li>
+        
+                        <li>
+                            <p>
+                                Use the chain rule to find <m>\displaystyle \frac{dT}{dx}</m>.
+                            </p>
+                        </li>
+        
+                        <li>
+                            <p>
+                                Determine whether <m>T</m> is increasing or decreasing as
+                                <m>x</m> increases through <m>x=3</m>.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+</statement>
+<answer>
+  <ol marker="(a)">
+    <li>
+       <p> Differentiate implicitly: <md>2x+2y\frac{dy}{dx}=0.</md> Hence <md>\frac{dy}{dx}= -\frac{x}{y}.</md> At <m>(3,4)</m>, <m>\displaystyle \frac{dy}{dx}=-\frac{3}{4}.</m> 
+       </p>
+    </li>
+    <li>
+        <p>
+            Differentiate <m>T=x^{2}y</m>: <md>\frac{dT}{dx}= 2xy+x^{2}\frac{dy}{dx}.</md> Substituting <m>x=3</m>, <m>y=4</m>, and <m>\displaystyle dy/dx=-3/4</m>, <md>\frac{dT}{dx}= 2(3)(4)+9\left(-\frac{3}{4}\right) = 24-\frac{27}{4}= \frac{69}{4}.</md> 
+         </p>
+    </li>
+    <li>
+        <p> Since <m>\displaystyle \frac{dT}{dx}=\frac{69}{4}&gt;0,</m> <m>T</m> is increasing as <m>x</m> increases through <m>x=3</m>. 
+         </p>
+    </li>
+    </ol>
+</answer>
+ </exercise>
+
+ 
+<exercise xml:id="exam2-f26-q3">
+<statement>
+<p>
+    Consider the curve
+    <md>
+        x^{2}+\sin(y)=2.
+    </md>
+</p>
+
+<figure xml:id="F26Ex2q3pic" xmlns:xi="http://www.w3.org/2001/XInclude">
+      <caption>Graph of <m>x^2+\sin(y)=2</m>.</caption>
+      <image source="images/ImplicitAExam2F26.jpg" width="50%">
+        <description>A graph showing x squared plus sin(y) equal to 2.</description>
+      </image>
+</figure>
+
+<ol marker="(a)">
+<li> <p>
+    Find <m>\displaystyle \dfrac{dy}{dx}</m>.
+</p>
+</li>
+<li>
+    <p>
+        Find the slope of the curve at the point
+                <m>\displaystyle (1,\tfrac{\pi}{2}).</m>
+    </p>
+</li>
+<li>
+    <p>
+        Find the equation of the tangent line at
+                <m>\displaystyle (1,\tfrac{\pi}{2}).</m>
+    </p>
+</li>
+<li>
+    <p>
+        Determine whether the curve is increasing or decreasing at
+                <m>(1,\tfrac{\pi}{2}).</m> Explain your reasoning.
+    </p>
+</li>
+</ol>
+</statement>
+
+<answer>
+<ol marker="(a)">
+<li>
+    <p>
+        Differentiate implicitly:
+                <md>
+                    2x+\cos(y)\frac{dy}{dx}=0.
+                </md>
+                Hence
+                <md>
+                    \frac{dy}{dx}= -\frac{2x}{\cos(y)}.
+                </md>
+    </p>
+</li>
+<li>
+    <p>
+        At <m>(1,\pi/2)</m>,
+                <md>
+                    \cos\left(\frac{\pi}{2}\right)=0.
+                </md>
+                Therefore
+                <md>
+                    \frac{dy}{dx}= -\frac{2}{0},
+                </md>
+                which is undefined.
+    </p>
+</li>
+<li>
+    <p>
+        Because the slope is undefined (and approaches infinity as <m>x</m> gets closer to 1), the tangent line is vertical: <m>x=1.</m>
+    </p>
+</li>
+<li>
+    <p>
+        The curve is neither increasing nor decreasing at this point; it has a vertical tangent. 
+    </p>
+</li>
+</ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q4">
+<statement>
+<p>
+    A function <m>f</m> is invertible.
+    At the point <m>(2,5)</m> on the graph of <m>f</m>, the tangent line has
+    slope <m>4</m>.
+</p>
+<ol marker="(a)">
+    <li> <p> What point lies on the graph of <m>f^{-1}</m>? </p>
+    </li>
+    <li>
+        <p>
+            What is the slope of the tangent line to <m>f^{-1}</m> at that point?
+        </p>
+    </li>
+</ol>
+ </statement>
+ <answer>
+    <p>
+        <ol marker="(a)">
+            <li>
+                <p>
+                Since <m>f(2)=5,</m> the inverse passes through <m>(5,2).</m>
+                </p>
+            </li>
+            <li>
+                <p>
+               Using the inverse derivative formula,
+                              <m>\displaystyle (f^{-1})'(5) = \frac{1}{f'(2)}= \frac{1}{4}.</m> Thus the slope
+                              is <m>\displaystyle \frac{1}{4}.</m>
+                </p>
+            </li>
+        </ol>
+    </p>
+ </answer>
+ </exercise>
+
+<exercise xml:id="exam2-f26-q5">
+<statement>
+<p>
+    A function <m>f</m> is one-to-one.
+    Information about <m>f</m> is given in <xref ref="TableffprimeExam26q5"/>.
+</p>
+<table xml:id="TableffprimeExam26q5" >
+        <title>Information about <m>f(x)</m> and <m>f'(x)</m> at various values of <m>x</m>.</title>
+<tabular halign="center" bottom="minor" top="minor">
+      <row header="yes">
+      <cell><m>x</m></cell>
+      <cell><m>f(x)</m></cell>
+      <cell><m>f'(x)</m></cell>
+    </row>
+    <row>
+      <cell>1</cell>
+      <cell>4</cell>
+      <cell>2</cell>
+    </row>
+    <row>
+      <cell>3</cell>
+      <cell>7</cell>
+      <cell>5</cell>
+    </row>
+    <row>
+      <cell>5</cell>
+      <cell>10</cell>
+      <cell>8</cell>
+    </row>
+  </tabular>
+ </table>
+      
+<ol marker="(a)">
+    <li>
+        <p>
+           Find <m>(f^{-1})(7)</m>.
+        </p>
+    </li>
+    <li>
+        <p>
+             Find <m>(f^{-1})'(7)</m>.
+        </p>
+    </li>
+    <li>
+        <p>
+            Find the equation of the tangent line to <m>y=f^{-1}(x)</m> at <m>x=7</m>.
+        </p>
+    </li>
+    <li>
+        <p>
+           Explain why the slope of this tangent line is related to the slope of the
+                       tangent line to <m>y=f(x)</m> at <m>x=3</m>. 
+        </p>
+    </li>
+</ol>
+</statement>
+
+<answer>
+    <p>
+        <ol marker="(a)">
+            <li>
+                <p>
+                   Since <m>f(3)=7,</m> <m>f^{-1}(7)=3.</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                    <m>\displaystyle (f^{-1})'(7) = \frac{1}{f'(3)}= \frac{1}{5}.</m>
+                </p>
+            </li>
+            <li>
+                <p> The point is <m>(7,3)</m> and the slope is <m>1/5</m>.
+                                Thus
+                                <md>
+                                    y-3 = \frac{1}{5}(x-7).
+                                </md>
+                </p>
+            </li>
+            <li>
+                <p>
+                    The graph of <m>f^{-1}</m> is the reflection of the graph of <m>f</m> across the
+                                        line <m>y=x</m>.
+                                        Reflection interchanges rise and run, so slopes become reciprocals.
+                </p>
+            </li>
+        </ol>
+    </p>
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q6">
+<statement>
+<p>
+    Suppose a differentiable function satisfies
+    <md>
+        f(4) = 7, \qquad f'(4) = -3.
+    </md>
+    Let <m>g(x) = f(x^{2}).</m> Find <m>g'(2)</m> and determine if <m>g</m> is
+    increasing or decreasing on an interval around <m>x=2</m>.
+</p>
+</statement>
+
+<answer>
+    <p>
+            Using the chain rule, <m>g'(x) = f'(x^{2})(2x).</m> Therefore
+            <m>g'(2) = f'(4)(4) = (-3)(4) = -12.</m> Since <m>g'(2)&lt;0,</m> <m>g</m>
+            is decreasing near <m>x=2</m>.
+        </p>
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q7">
+<statement>
+<p>
+    Two functions are given:
+    <md>
+        f(x)=3e^{2x}\qquad \text{ and }\qquad g(x)=10e^{x}.
+    </md>
+
+    <ol marker="(a)">
+        <li>
+            <p>
+                At <m>x=0</m>, which function is increasing more rapidly?
+            </p>
+
+
+        </li>
+
+        <li>
+            <p>
+                At <m>x=\ln(5)</m>, which function is increasing more rapidly?
+                <!--%\vspace{20mm}-->
+            </p>
+
+        </li>
+    </ol>
+</p>
+</statement>
+<answer>
+<ol marker="(a)">
+<li>
+            <p>
+                Differentiate: <m>f'(x)=6e^{2x}, g'(x)=10e^{x}.</m> At <m>x=0</m>, <m>f'(0)=6</m> and <m>g'(0)=10.</m> Therefore <m>g</m> is increasing more rapidly. 
+            </p>
+</li>
+<li>
+            <p>
+                At <m>x=\ln 5</m>, <m>f'(\ln 5) = 6e^{2\ln 5}= 6(25) = 150</m> and <m>g'(\ln 5) = 10e^{\ln 5}= 50.</m> Therefore <m>f</m> is increasing more rapidly. 
+            </p>
+</li>
+
+    </ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q8">
+<statement>
+<p>
+    The graph of an unknown function <m>f</m> is shown in <xref ref="F26Ex2q8pic"/>.
+    Assume the pattern shown continues to both the left and right.
+</p>
+
+<figure xml:id="F26Ex2q8pic" xmlns:xi="http://www.w3.org/2001/XInclude">
+      <caption>Graph of <m>f(x)</m> where the pattern is assumed to continue.</caption>
+      <image source="images/PeriodicAExam2F26.jpg" width="75%">
+        <description>A graph with an unknown pattern.</description>
+      </image>
+</figure>
+
+<ol marker="(a)">
+<li>
+    <p>
+            If <m>f'(x)</m> ever equal to 0?
+        </p>
+</li>
+<li>
+    <p>
+            Is <m>f'(x)</m> periodic?
+        </p>
+</li>
+<li>
+    <p>
+            If <m>f'(x)</m> is periodic, what is the period?
+                        If it is not periodic, why not?
+        </p>
+</li>
+<li>
+    <p>
+        At which <m>x</m>-values, if any, does <m>f'(x)</m> fail to exist?
+    </p>
+</li>
+<li>
+    <p>
+        At what <m>x</m>-values would the maximum value(s) of <m>f'(x)</m> exist?
+    </p>
+</li>
+<li>
+    <p>
+        On what interval(s) is <m>f''(x) &lt; 0</m>?
+    </p>
+</li>
+<li>
+    <p>
+        On what interval(s) is <m>f'(x)</m> increasing?
+    </p>
+</li>
+</ol>
+</statement>
+<answer>
+    <ol marker="(a)">
+        <li>
+            <p>
+                            Yes.
+                            <m>f'(x)=0</m> where the graph has horizontal tangents.
+                        </p>
+        </li>
+        <li>
+            <p> Yes.  The slope repeats. </p>
+        </li>
+        <li>
+            <p>
+                            <m>2\pi</m>.
+                            he period of <m>f'</m> equals the period of <m>f</m>.
+                        </p>
+        </li>
+        <li>
+            <p>
+                Odd integer multiples of <m>\pi</m>.
+                                <m>f'</m> fails to exist at corners, cusps, vertical tangents, or
+                                discontinuities.
+            </p>
+        </li>
+        <li>
+            <p>
+               At even integer multiples of <m>\pi</m>.
+                               The maximum values of <m>f'</m> occur where the graph has the largest positive
+                               slope. 
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>\dots (-2\pi, -\pi) \cup (0,\pi) \cup (2\pi, 3\pi) \cup (4\pi, 5\pi) \cup \dots</m>.
+                                <m>f''(x)&lt;0</m> wherever the graph is concave down.
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>\dots (-3\pi, -2\pi) \cup (-\pi,0) \cup (\pi, 2\pi) \cup (3\pi, 4\pi) \cup \dots</m>.
+                                <m>f'</m> is increasing wherever the graph is concave up.
+            </p>
+        </li>
+    </ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q9">
+<statement>
+<p>
+    Let <m>f(x)=\sqrt{x}.</m>
+    <ol marker="(a)">
+        <li>
+            <p>
+                Find the tangent line to <m>f</m> at <m>x=9</m>.
+            </p>
+
+
+        </li>
+
+        <li>
+            <p>
+                Use your tangent line to estimate <m>\sqrt{9.2}.</m> Is your
+                estimate likely an overestimate or underestimate?
+                Explain.
+            </p>
+
+
+        </li>
+    </ol>
+</p>
+</statement>
+<answer>
+    <ol marker="(a)">
+        <li>
+            <p>
+                <m>\displaystyle f'(x)=\frac{1}{2\sqrt{x}}.</m> At <m>x=9</m>, <m>f(9)=3, f'(9)=\frac{1}{6}.</m> So the tangent line is given by <md>y-3 = \frac{1}{6}(x-9).</md> 
+            </p>
+        </li>
+        <li>
+            <p>
+                Using the tangent line, <md>L(9.2) = 3+\frac{1}{6}(0.2) = 3+\frac{1}{30}\approx 3.0333.</md> Thus <md>\sqrt{9.2}\approx 3.0333.</md> Since <m>\displaystyle f''(x) = -\frac{1}{4x^{3/2}}&lt;0,</m> the graph is concave down, so the tangent line gives an overestimate. 
+            </p>
+        </li>
+    </ol>
+
+</answer>
+</exercise>
+
+<exercise xml:id="exam2-f26-q10">
+<statement>
+    <p>
+      A differentiable periodic function satisfies
+      <m>f(x+5)=f(x)</m> for every real number <m>x</m>.
+      Suppose <m>f'(2)=7</m>. Which of the following must be true?
+    </p>
+  </statement>
+
+  <choices randomize="yes">
+
+    <choice correct="yes">
+      <statement>
+        <p><m>f'(7)=7</m></p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. Since <m>f(x+5)=f(x)</m>, differentiating both sides
+          gives <m>f'(x+5)=f'(x)</m>. Therefore,
+          <m>f'(7)=f'(2)=7</m>.
+        </p>
+      </feedback>
+    </choice>
+
+    <choice>
+      <statement>
+        <p><m>f'(7)=0</m></p>
+      </statement>
+      <feedback>
+        <p>
+          No. The derivative of a differentiable periodic function
+          is also periodic with the same period. Therefore,
+          <m>f'(7)=f'(2)=7</m>.
+        </p>
+      </feedback>
+    </choice>
+
+    <choice>
+      <statement>
+        <p><m>f(7)=7</m></p>
+      </statement>
+      <feedback>
+        <p>
+          No. Periodicity guarantees that <m>f(7)=f(2)</m>,
+          but knowing <m>f'(2)=7</m> does not determine
+          the value of <m>f(2)</m>.
+        </p>
+      </feedback>
+    </choice>
+
+    <choice>
+      <statement>
+        <p><m>f(2)=7</m></p>
+      </statement>
+      <feedback>
+        <p>
+          No. The derivative <m>f'(2)=7</m> gives the instantaneous
+          rate of change of the function at <m>x=2</m>,
+          not the value of the function.
+        </p>
+      </feedback>
+    </choice>
+
+  </choices>
+
+</exercise>
+
+<exercise xml:id="exam2-f26-q11">
+<statement>
+<p>
+    <xref ref="TableffpggpExamF26q11"/> gives values of two differentiable functions <m>f</m>
+    and <m>g</m> and their derivatives.
+    Evaluate each quantity.
+</p>
+
+<table xml:id="TableffpggpExamF26q11" >
+        <title>Information about <m>f(x)</m>, <m>f'(x)</m>, <m>g(x)</m> and <m>g'(x)</m> at various values of <m>x</m>.</title>
+<tabular halign="center" bottom="minor" top="minor">
+      <row header="yes">
+      <cell><m>x</m></cell>
+      <cell><m>f(x)</m></cell>
+      <cell><m>f'(x)</m></cell>
+      <cell><m>g(x)</m></cell>
+      <cell><m>g'(x)</m></cell>
+    </row>
+    <row>
+      <cell>1</cell>
+      <cell>2</cell>
+      <cell>5</cell>
+      <cell>3</cell>
+      <cell>-1</cell>
+    </row>
+    <row>
+      <cell>2</cell>
+      <cell>4</cell>
+      <cell>6</cell>
+      <cell>1</cell>
+      <cell>2</cell>
+    </row>
+    <row>
+      <cell>3</cell>
+      <cell>1</cell>
+      <cell>-2</cell>
+      <cell>5</cell>
+      <cell>4</cell>
+    </row>
+  </tabular>
+</table>
+
+<ol marker="(a)">
+    <li>
+        <p>
+             <m>(fg)'(2)</m> 
+        </p>
+    </li>
+    <li>
+        <p>
+            <m>\left(\dfrac{f}{g}\right)'(2)</m>
+        </p>
+    </li>
+    <li>
+        <p>
+            <m>\dfrac{d}{dx}[f(g(x))]\Big|_{x=1}</m>
+        </p>
+    </li>
+    <li>
+        <p>
+            <m>\dfrac{d}{dx}[g(f(x))]\Big|_{x=3}</m>
+        </p>
+    </li>
+    <li>
+        <p>
+            <m>\dfrac{d}{dx}[f(x)^{2}g(x)]\Big|_{x=3}</m>
+        </p>
+    </li>
+</ol>
+</statement>
+<answer>
+<ol marker="(a)">
+    <li>
+        <p>
+            <m>\displaystyle (fg)'(2) = f'(2)g(2)+f(2)g'(2) = 6(1)+4(2) = 14.</m>
+        </p>
+    </li>
+    <li>
+        <p>
+           <m>\displaystyle \left(\frac{f}{g}\right)'(2) = \frac{f'(2)g(2)-f(2)g'(2)}{g(2)^{2}}= \frac{6(1)-4(2)}{1}= -2.</m>
+        </p>
+    </li>
+    <li>
+        <p>
+           <m>(f\circ g)'(1) = f'(g(1))g'(1) = f'(3)(-1) = (-2)(-1) = 2.</m>
+        </p>
+    </li>
+    <li>
+        <p>
+             <m>(g\circ f)'(3) = g'(f(3))f'(3) = g'(1)(-2) = (-1)(-2) = 2.</m>
+        </p>
+    </li>
+    <li>
+        <p>
+            <md>
+                            \frac{d}{dx}[f(x)^{2}g(x)] = 2f(x)f'(x)g(x)+f(x)^{2}g'(x).
+                        </md>
+                        At <m>x=3</m>,
+                        <md>
+                            2(1)(-2)(5)+(1)^{2}(4) = -20+4 = -16.
+                        </md>
+        </p>
+    </li>
+</ol>
+</answer>
+</exercise>
+
+</exercises>
+
+</section>
+</handout>
