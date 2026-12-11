@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout>
+  <title>Exam 3 - Fall 2026</title>
+
+<section>
+<title>Topics</title>
+
+    <p>3.1-4.2
+    </p>
+
+    <p>
+      Be sure to try each question before looking at the solutions.
+    </p>
+
+  <exercises xml:id="exercises-f26exam3">
+    <title>Questions</title>
+
+<exercise xml:id="exam3-f26-q1">
+<statement>
+    <p>
+            Let <m>f(x)=x^{3}-6x^{2}+9x+1.</m>
+    </p>
+    <ol marker="(a)">
+        <li>
+    <p>
+        Find all critical numbers of <m>f(x)</m>.
+    </p>
+        </li>
+        <li>
+            <p>
+                Determine intervals on which <m>f(x)</m> is increasing and decreasing.
+            </p>
+        </li>
+        <li>
+            <p>
+                Determine all local extrema (e.g.
+                                maxima/minima) of <m>f(x)</m>.
+            </p>
+        </li>
+    </ol>
+    </statement>
+    <answer>
+        <p>
+            <ol marker="(a)">
+                <li>
+                    <p>
+                        <m>f'(x)=3x^{2}-12x+9 =3(x-1)(x-3).</m> Critical numbers occur where
+                                                <m>f'(x)=0</m>: <m>x=1, x=3.</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                       Since <m>f'(x)=3(x-1)(x-3),</m> the sign chart is
+                                               <md>
+                                                   \begin{array}{c|ccc}x &amp; (-\infty,1) &amp; (1,3) &amp; (3,\infty)\\ \hline f'(x) &amp; + &amp; - &amp; +\end{array}
+                                               </md>
+                                               Hence <m>f(x)</m> is increasing on <m>(-\infty,1)\cup(3,\infty)</m> and
+                                               decreasing on <m>(1,3).</m> 
+                    </p>
+                </li>
+                <li>
+    <p>
+        <m>f(1)=1-6+9+1=5</m> and <m>f(3)=27-54+27+1=1.</m> Since <m>f'</m> changes from
+                <m>+</m> to <m>-</m> at <m>x=1</m>, <m>f</m> has a local maximum at <m>x=1</m>
+                and <m>f(1)=5.</m> Since <m>f'</m> changes from <m>-</m> to <m>+</m> at
+                <m>x=3</m>, <m>f</m> has a local minimum at <m>x=3</m> and <m>f(3)=1.</m>
+    </p>
+                </li>
+            </ol>
+        </p>
+    </answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q2">
+<statement>
+       <p>
+                  Find the value of <m>\displaystyle \sum_{k=1}^{4}(k^{2}+1).</m>
+              </p>
+</statement>
+<answer>
+    <p>
+        <md>
+                    <mrow> \sum_{k=1}^{4}(k^{2}+1) \mathstrut \amp = (1^{2}+1)+(2^{2}+1)+(3^{2}+1)+(4^{2}+1) </mrow>
+                    <mrow> \amp =2+5+10+17 = 34.</mrow>
+        </md>
+    </p>
+</answer>
+ </exercise>
+
+ 
+<exercise xml:id="exam3-f26-q3">
+<statement>
+<p>
+    Find the absolute maximum and absolute minimum values of
+    <m>f(x)=x^{3}-12x-5</m> on the interval <m>[-4,6]</m>.
+</p>
+</statement>
+
+<answer>
+    <p>
+            Since <m>f</m> is continuous on <m>[-4,6]</m>, the Extreme Value Theorem
+            applies.
+            <md>
+                f'(x)=3x^{2}-12=3(x-2)(x+2).
+            </md>
+            Critical numbers: <m>x=-2, x=2.</m> Evaluate:
+            <md>
+                f(-4)=-64+48-5=-21,
+            </md>
+            <md>
+                f(-2)=-8+24-5=11,
+            </md>
+            <md>
+                f(2)=8-24-5=-21,
+            </md>
+            <md>
+                f(6)=216-72-5=139.
+            </md>
+            Thus the absolute maximum value is <m>139</m> at <m>x=6</m> and the absolute minimum value
+            is <m>-21</m> at <m>x=-4</m> and <m>x=2</m>.
+        </p>
+</answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q4">
+<statement>
+<p>
+    An isosceles triangle has two sides of length <m>s</m> (measured in feet)
+    and the base of length 6 feet.
+    Let <m>A</m> be the area of the triangle.
+    Suppose that <m>s</m> is increasing at a rate of 4 ft/min.
+</p>
+<figure xml:id="F26Ex3q4">
+  <caption>An isosceles triangle.</caption> 
+  <image xml:id="Exam3F26q4pic" width="35%" >
+<description>An isosceles triangle.
+</description>
+    <latex-image>
+\begin{tikzpicture}[scale=0.8]
+  % Vertices
+  \coordinate (A) at (-3,0);
+  \coordinate (B) at (3,0);
+  \coordinate (C) at (0,7);
+  \coordinate (D) at (0,0);
+  % Triangle
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  % Altitude
+  \draw[dashed] (C) -- (D);
+  % Right-angle marker
+  \draw (-0.25,0) -- (-0.25,0.25) -- (0,0.25);
+  % Labels
+  \node[left] at (-1.5,3.5) {$s$};
+  \node[right] at (1.5,3.5) {$s$};
+  \node[below] at (0,0) {$6$};
+  \node[right] at (0,2.5) {$h$};
+\end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+
+<ol marker="(a)">
+    <li>
+        <p>
+            At what rate is the perimeter of the triangle changing when <m>s=8</m> feet?
+        </p>
+    </li>
+    <li>
+        <p>
+            At what rate is the area of the triangle changing when
+                        <m>A = 12 \text{ ft}^{2}</m>?
+        </p>
+    </li>
+</ol>
+</statement>
+<answer>
+    <ol marker="(a)">
+        <li>
+            <p>
+                The perimeter is given by <m>P(s)=2s+6.</m> So
+                                <m>\displaystyle \frac{dP}{dt}=2\frac{ds}{dt}.</m> Given
+                                <m>\displaystyle \frac{ds}{dt}=4, \frac{dP}{dt}=8\text{ ft/min}.</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                Using the right triangle, <m>s^{2}=h^{2}+3^{2}.</m> So <m>h=\sqrt{s^{2}-9}.</m>
+                                The area of the triangle is then given by
+                                <md>
+                                    A=\frac{1}{2}(6)h =3h = 3\sqrt{s^{2}-9}.
+                                </md>
+                                So
+                                <md>
+                                    \frac{dA}{dt}= \frac{3s}{\sqrt{s^{2}-9}}\frac{ds}{dt}.
+                                </md>
+                                When <m>A=12</m>,
+                                <md>
+                                    12=3\sqrt{s^{2}-9}.
+                                </md>
+                                <md>
+                                    4=\sqrt{s^{2}-9}.
+                                </md>
+                                <md>
+                                    s^{2}=25.
+                                </md>
+                                <md>
+                                    s=5.
+                                </md>
+                                Hence
+                                <md>
+                                    \frac{dA}{dt}= \frac{3(5)}{4}(4) = 15 \text{ ft}^{2}/\text{min}.
+                                </md>
+            </p>
+        </li>
+    </ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q5">
+<statement>
+<p>
+    An object is moving along a straight line path with velocity <m>v</m> (in
+    meters per second) at time <m>t</m> (in seconds) given by the piecewise
+    linear function whose graph is pictured.
+</p>
+<figure xml:id="F26Ex3q5">
+  <caption>Velocity <m>v</m> of an object moving along a straight line path.</caption> 
+  <image xml:id="Exam3F26q5pic" width="50%" >
+<description>Velocity graph v(t): decreases linearly from (0, 0) to (1, -1), remains constant at -1 until t = 2, then increases linearly through (3, 0) to (6, 3).
+</description>
+    <latex-image>
+\begin{tikzpicture}[scale=1] 
+% Axes 
+\draw[step=1cm,color=gray!35] (0,-1) grid (6,3);
+\draw[->] (-0.1,0) -- (6.7,0) node[below] {$t$}; 
+\draw[->] (0,-1.2) -- (0,3.4) node[right] {$v$}; 
+% Tick marks and labels on x-axis 
+\foreach \x in {1,...,6} { \draw (\x,0.1) -- (\x,-0.1); 
+\node[below] at (\x,0) {\x}; } 
+% Tick marks and labels on y-axis 
+\foreach \y in {-1,1,2,3} { \draw (0.1,\y) -- (-0.1,\y); 
+\node[left] at (0,\y) {\y}; } 
+% Graph of f 
+\draw[line width=2pt,linecolor] (0,0) -- (1,-1) -- (2,-1) -- (3,0) -- (6,3); 
+% Label 
+\node at (4.2,2.4) {\large $v(t)$}; 
+\end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+<ol marker="(a)">
+    <li>
+        <p>
+            Determine the total distance traveled by the object between times <m>t=0</m> and
+                        <m>t=4</m> seconds.
+        </p>
+    </li>
+    <li>
+        <p>
+           If the object is located at position <m>x=17</m> at time <m>t=0</m>, at what
+                      location is the object located at time <m>t=2</m> seconds?
+        </p>
+    </li>
+</ol>
+</statement>
+<answer>
+<ol marker="(a)">
+    <li>
+        <p>
+           From the graph:
+                      <ul>
+                          <li>
+                              <p>
+                                  Triangle on <m>[0,1]</m>: area
+                                  <m>=\frac{1}{2}(1)(1)=\frac{1}{2}</m>.
+                              </p>
+                          </li>
+           
+                          <li>
+                              <p>
+                                  Rectangle on <m>[1,2]</m>: area <m>=1</m>.
+                              </p>
+                          </li>
+           
+                          <li>
+                              <p>
+                                  Triangle on <m>[2,3]</m>: area <m>=\frac{1}{2}</m>.
+                              </p>
+                          </li>
+           
+                          <li>
+                              <p>
+                                  Triangle on <m>[3,4]</m>: area <m>=\frac{1}{2}</m>.
+                              </p>
+                          </li>
+                      </ul>
+                      Distance traveled is total area:
+                      <m>\frac{1}{2}+1+\frac{1}{2}+\frac{1}{2} = \frac{5}{2} {\text{ meters}}.</m>
+        </p>
+    </li>
+    <li>
+        <p>
+           The displacement from <m>0</m> to <m>2</m> is
+                      <m>-\frac{1}{2}-1 = -\frac{3}{2}.</m> Starting at <m>x=17</m>, we move to
+                      <m>x= 17-\frac{3}{2} = \frac{31}{2} \text{ meters}.</m> 
+        </p>
+    </li>
+</ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q6">
+<statement>
+<p>
+    A function <m>g(x)</m> is graphed in <xref ref="F26Ex3q6"/>
+</p> 
+
+<figure xml:id="F26Ex3q6">
+  <caption>The graph of <m>g(x)</m>.</caption> 
+  <image xml:id="Exam3F26q6pic" width="50%" >
+<description>Graph of g(x) consisting of line segments connecting (0,0), (1,1), (2,1), (5,-2), (6,0), and (8,2).
+</description>
+    <latex-image>
+\begin{tikzpicture}[scale=0.9] 
+%%\fill [color=cred!15] (0,0) -- (0,1) -- (2,1) -- (2,0) -- (0,0);
+%%\fill [color=cred!15] (2,0) -- (2,-1) -- (4,-1) -- (4,0) -- (0,0);
+%%\fill [color=cred!15] (6,0) -- (6,2) -- (8,2) -- (8,0) -- (6,0);
+% Grid 
+\draw[gray!80] (0,-2.2) grid (8,2.2); 
+% Axes 
+\draw[->] (-0.1,0) -- (8.4,0) node[below] {$x$}; 
+\draw[->] (0,-2.2) -- (0,2.5) node[right] {$y$}; 
+% x-axis tick labels 
+\foreach \x in {1,...,8} { \draw (\x,0.1) -- (\x,-0.1); 
+\node[below] at (\x,0) {\x}; } 
+% y-axis tick labels 
+\foreach \y in {-2,-1,1,2} { \draw (0.1,\y) -- (-0.1,\y); 
+\node[left] at (0,\y) {\y}; } 
+% Graph of g(x) 
+\draw[line width=2pt, color=linecolor] (0,0) -- (1,1) -- (2,1) -- (5,-2) -- (6,0) -- (8,2); 
+% Label 
+\node at (4.2,1.5) {$y=g(x)$}; 
+\end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+
+<ol marker="(a)">
+    <li>
+        <p>
+            Illustrate the right Riemann sum <m>R_{4}</m> of <m>g</m> on <m>[0, 8]</m> for
+                        <m>n =4</m> by shading appropriate rectangles on the figure.
+        </p>
+    </li>
+    <li>
+        <p>
+            Compute the value of the right Riemann sum <m>R_{4}</m> of <m>g</m> on
+                        <m>[0, 8]</m> for <m>n = 4</m>.
+        </p>
+    </li>
+    <li>
+        <p>
+            For <m>x_{k}^{*} = 2k-1</m> and <m>\Delta x = 2</m>, compute the value of
+                        <m>\displaystyle \sum_{k=1}^{3} g(x_{k}^{*}) \Delta x .</m>
+        </p>
+    </li>
+    </ol>
+</statement>
+<answer>
+    <ol marker="(a)">
+        <li>
+<figure xml:id="F26Ex3q6Ans">
+  <caption>An illustration of the right Riemann sum <m>R_4</m> of a function on <m>[0,8]</m>.</caption> 
+  <image xml:id="Exam3F26q6Anspic" width="50%" >
+<description>Graph of g(x) connecting (0,0), (1,1), (2,1), (5,-2), (6,0), and (8,2), with red rectangles of width 1 over intervals [0,1], [1,2], [2,3], [3,4], [6,7], and [7,8], extending between the graph and the x-axis.
+</description>
+    <latex-image>
+\begin{tikzpicture}[scale=0.9] 
+\fill [color=red!15] (0,0) -- (0,1) -- (2,1) -- (2,0) -- (0,0);
+\fill [color=red!15] (2,0) -- (2,-1) -- (4,-1) -- (4,0) -- (0,0);
+\fill [color=red!15] (6,0) -- (6,2) -- (8,2) -- (8,0) -- (6,0);
+% Grid 
+\draw[gray!80] (0,-2.2) grid (8,2.2); 
+% Axes 
+\draw[->] (-0.1,0) -- (8.4,0) node[below] {$x$}; 
+\draw[->] (0,-2.2) -- (0,2.5) node[right] {$y$}; 
+% x-axis tick labels 
+\foreach \x in {1,...,8} { \draw (\x,0.1) -- (\x,-0.1); 
+\node[below] at (\x,0) {\x}; } 
+% y-axis tick labels 
+\foreach \y in {-2,-1,1,2} { \draw (0.1,\y) -- (-0.1,\y); 
+\node[left] at (0,\y) {\y}; } 
+% Graph of g(x) 
+\draw[line width=2pt, color=linecolor] (0,0) -- (1,1) -- (2,1) -- (5,-2) -- (6,0) -- (8,2); 
+% Label 
+\node at (4.2,1.5) {$y=g(x)$}; 
+\end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+        </li>
+        <li>
+            <p>
+                <m>R_{4} = 2(1)+2(-1) + 2(0) + 2(2) = 4</m>
+            </p>
+        </li>
+        <li>
+            <p>
+               <md><mrow> \displaystyle \sum_{k=1}^{3} g(x_{k}^{*}) \Delta x \mathstrut \amp = g(1)(2) + g(3)(2) + g(5)(2) </mrow>
+               <mrow> \amp = 1(2) + 0(2) + -2(2) </mrow>
+               <mrow> \amp = -2.</mrow></md> 
+            </p>
+        </li>
+        </ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q7">
+<statement>
+Calculate each limit.  Defend your responses.
+<ol marker="(a)">
+    <li>
+        <p>
+            <m>\displaystyle \lim_{x \rightarrow 0}\frac{\cos(x) - 1 + x^{2}}{x^{2}}</m>
+        </p>
+    </li>
+    <li>
+        <p>
+            <m>\displaystyle \lim_{x \rightarrow \pi^-}\frac{x-\pi}{\sec(x)}</m>
+        </p>
+    </li>
+    <li>
+        <p>
+            <m>\displaystyle \lim_{x \rightarrow -\infty}(x-6)e^{-x}</m>
+        </p>
+    </li>
+    </ol>
+</statement>
+<answer>
+    <ol marker="(a)">
+        <li>
+            <p>
+                By L'Hôpital's rule (twice),
+                                <md>
+                                    <mrow> \displaystyle \lim_{x \rightarrow 0}\frac{\cos(x) - 1 + x^{2}}{x^{2}} \mathstrut \amp = \lim_{x \rightarrow 0}\frac{-\sin(x) - 1 + 2(x)}{2(x)}</mrow>
+                                    <mrow> \amp = \frac{ -\cos(0) + 2}{2} </mrow>
+                                    <mrow> \amp = \frac{1}{2}</mrow>
+                                </md>
+            </p>
+        </li>
+        <li>
+            <p>
+                L'Hôpital's rule is not only not needed, it is not applicable:
+                                <md>
+                                    <mrow> \lim_{x\to\pi^-}\frac{x-\pi}{\sec x} \mathstrut \amp = \lim_{x\to\pi^-}(x-\pi)\cos x </mrow>
+                                    <mrow> \amp = 0\cdot(-1) </mrow>
+                                    <mrow> \amp = 0. </mrow>
+                                </md>
+            </p>
+        </li>
+        <li>
+            <p>
+                This limit has a determinant (not indeterminant) form so L'Hôpital's rule is not
+                                applicable.
+                                <m>\displaystyle \lim_{x \rightarrow -\infty}(x-6)e^{-x}</m> has the form
+                                <m>-\infty \cdot \infty</m> so the limit is just this product which is
+                                <m>-\infty</m>.
+                                The idea here is that large negative number times a large positive number will
+                                be an even larger large negative number.
+            </p>
+        </li>
+        </ol>
+</answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q8">
+<statement>
+<p>
+    An isosceles triangle has its vertex at the origin, its base parallel to and
+    above the <m>x</m>-axis, and the vertices of its base on the parabola
+    <m>y=9-x^{2}</m> as shown in <xref ref="F26Ex3q8"/>. 
+    Find the area of the largest such triangle.
+</p>
+<figure xml:id="F26Ex3q8">
+  <caption>An isosceles triangle with a vertex at the origin and vertices on the parabola <m>y=9-x^2.</m></caption> 
+  <image xml:id="Exam3F26q8pic" width="50%" >
+<description>Graph of a downward-opening parabola with the equation y equals nine minus x squared. A shaded triangle has vertices at the origin, negative two comma five, and two comma five. The right vertex is labeled x comma y.
+</description>
+    <latex-image>
+\begin{tikzpicture}[scale=0.8] 
+% Grid 
+%%\draw[gray!40] (0,-3) grid (8,2.2); 
+\fill[color=linecolor!15] (0,0) -- (2,5) -- (-2,5) -- (0,0);
+% Axes 
+\draw[->] (-4,0) -- (4,0) node[below] {$x$}; 
+\draw[->] (0,-1) -- (0,9.5) node[right] {$y$}; 
+% x-axis tick labels 
+\foreach \x in {-3,...,3} { \draw (\x,0.1) -- (\x,-0.1); 
+\node[below] at (\x,0) {\x}; } 
+% y-axis tick labels 
+\foreach \y in {2,4,6,8} { \draw (0.1,\y) -- (-0.1,\y); 
+\node[left] at (0,\y) {\y}; } 
+% Graph of g(x) 
+\draw[color=linecolor, line width=2pt,domain=-3.15:3.15,samples=100] plot (\x, {9-\x*\x}); 
+\draw[line width=1pt] (0,0) -- (2,5) -- (-2,5) -- (0,0);
+% Label 
+\node at (2.5,8.5) {$y=9-x^2$}; 
+\fill (2,5) circle(4pt) node [right] at (2,5) {$(x,y)$};
+\end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+</statement>
+<answer>
+    <p>
+      The base endpoints are <m>(-x,9-x^{2})</m> and <m>(x,9-x^{2}).</m> The base
+            length of the triangle is <m>2x</m> and the height <m>y.</m> So the area of the
+            triangle is <m>A(x)=x(9-x^{2}).</m> Now <m>A'(x)=9-3x^{2}</m> and this gives a
+            critical number when <m>x^{2}=3</m> or <m>x=\pm\sqrt{3}.</m> In either case,
+            <m>y=9-3=6.</m> It then follows that the maximum area is
+            <m>A(\sqrt{3}) = \sqrt{3}(6) = 6\sqrt{3}.</m>
+    </p>
+</answer>
+</exercise>
+
+<exercise xml:id="exam3-f26-q9">
+<statement>
+<p> A rancher has 36 feet of fencing and wishes to construct a rectangular pen. A divider parallel to one side of the rectangle will split the pen into two smaller pens.  Express the area of the pen as a function of one variable and then determine the dimensions of the pen that maximize the total enclosed area.  What is this total enclosed area?</p>
+</statement>
+<answer>
+    <p>
+        Let width be <m>x</m>, length be <m>y</m>.
+                The constraint we have is that
+                <md>
+                    3x+2y=36.
+                </md>
+                so that
+                <md>
+                    y=\frac{36-3x}{2}.
+                </md>
+                The area of the pen is then
+                <md>
+                    A(x) = xy = x\left(\frac{36-3x}{2}\right) = 18x-\frac{3}{2}x^{2}.
+                </md>
+                <md>
+                    A'(x)=18-3x.
+                </md>
+                So, <m>A'(x)=0</m> when <m>x=6.</m> When <m>x=6</m>, <m>y=\frac{36-18}{2}=9.</m>
+                The maximum area is <m>A=6(9)=54.</m>
+    </p>
+</answer>
+</exercise>
+
+
+</exercises>
+
+</section>
+</handout>
